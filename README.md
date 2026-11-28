@@ -4,7 +4,7 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 
 ## Progress
 
-**Total solved: 45** (Easy 16 / Medium 29 / Hard 0) — last verified 2026-11-27
+**Total solved: 50** (Easy 17 / Medium 33 / Hard 0) — last verified 2026-11-28
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -53,8 +53,13 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 43 | House Robber II | DP | Medium | https://leetcode.com/problems/house-robber-ii/ |
 | 44 | Unique Paths II | DP | Medium | https://leetcode.com/problems/unique-paths-ii/ |
 | 45 | Edit Distance | DP | Medium | https://leetcode.com/problems/edit-distance/ |
+| 46 | Counting Bits | DP | Easy | https://leetcode.com/problems/counting-bits/ |
+| 47 | Minimum Path Sum | DP | Medium | https://leetcode.com/problems/minimum-path-sum/ |
+| 48 | Partition Equal Subset Sum | DP | Medium | https://leetcode.com/problems/partition-equal-subset-sum/ |
+| 49 | Jump Game | DP | Medium | https://leetcode.com/problems/jump-game/ |
+| 50 | Longest Palindromic Substring | DP | Medium | https://leetcode.com/problems/longest-palindromic-substring/ |
 
-Status: **All 45 Accepted on LeetCode** in live sessions and verified on the public profile (45 problems solved, Python3).
+Status: **All 50 Accepted on LeetCode** in live sessions and verified on the public profile (50 problems solved, Python3).
 Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
 Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
@@ -64,4 +69,5 @@ Day 6 submissions (2026-11-25): Find if Path Exists in Graph 2203239895, Find th
 Day 7 submissions (2026-11-25): Climbing Stairs 2203422690, Min Cost Climbing Stairs 2203424429, House Robber 2203426012, Longest Increasing Subsequence 2203428782, Coin Change 2203432758.
 Day 8 submissions (2026-11-26): Fibonacci Number 2203988766, Maximum Subarray 2203990196, Unique Paths 2203991637, Word Break 2203993552, Longest Common Subsequence 2203995758.
 Day 9 submissions (2026-11-27): N-th Tribonacci Number 2204594265, Decode Ways 2204595789, House Robber II 2204597125, Unique Paths II 2204598685, Edit Distance 2204601789.
+Day 10 submissions (2026-11-28): Counting Bits 2205176131, Minimum Path Sum 2205289846, Partition Equal Subset Sum 2205292042, Jump Game 2205293724, Longest Palindromic Substring 2205296490.
 Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
