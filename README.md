@@ -1,10 +1,10 @@
 # LeetCode DSA Journey — Bhaumik Bisht
 
-Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/)
 
+Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/)
 ## Progress
 
-**Total solved: 50** (Easy 17 / Medium 33 / Hard 0) — last verified 2026-11-28
+**Total solved: 59** (Easy 19 / Medium 39 / Hard 1) — last verified 2026-11-29
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -33,41 +33,51 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 23 | Binary Tree Level Order Traversal | Trees | Medium | https://leetcode.com/problems/binary-tree-level-order-traversal/ |
 | 24 | Validate Binary Search Tree | Trees | Medium | https://leetcode.com/problems/validate-binary-search-tree/ |
 | 25 | Kth Smallest Element in a BST | Trees | Medium | https://leetcode.com/problems/kth-smallest-element-in-a-bst/ |
-| 26 | Find if Path Exists in Graph | Graphs | Easy | https://leetcode.com/problems/find-if-path-exists-in-graph/ |
-| 27 | Find the Town Judge | Graphs | Easy | https://leetcode.com/problems/find-the-town-judge/ |
-| 28 | Number of Islands | Graphs | Medium | https://leetcode.com/problems/number-of-islands/ |
-| 29 | Clone Graph | Graphs | Medium | https://leetcode.com/problems/clone-graph/ |
+| 26 | Number of Islands | Graphs | Medium | https://leetcode.com/problems/number-of-islands/ |
+| 27 | Max Area of Island | Graphs | Medium | https://leetcode.com/problems/max-area-of-island/ |
+| 28 | Clone Graph | Graphs | Medium | https://leetcode.com/problems/clone-graph/ |
+| 29 | Pacific Atlantic Water Flow | Graphs | Medium | https://leetcode.com/problems/pacific-atlantic-water-flow/ |
 | 30 | Course Schedule | Graphs | Medium | https://leetcode.com/problems/course-schedule/ |
 | 31 | Climbing Stairs | DP | Easy | https://leetcode.com/problems/climbing-stairs/ |
-| 32 | Min Cost Climbing Stairs | DP | Easy | https://leetcode.com/problems/min-cost-climbing-stairs/ |
-| 33 | House Robber | DP | Medium | https://leetcode.com/problems/house-robber/ |
+| 32 | House Robber | DP | Medium | https://leetcode.com/problems/house-robber/ |
+| 33 | House Robber II | DP | Medium | https://leetcode.com/problems/house-robber-ii/ |
 | 34 | Longest Increasing Subsequence | DP | Medium | https://leetcode.com/problems/longest-increasing-subsequence/ |
-| 35 | Coin Change | DP | Medium | https://leetcode.com/problems/coin-change/ |
-| 36 | Fibonacci Number | DP | Easy | https://leetcode.com/problems/fibonacci-number/ |
-| 37 | Maximum Subarray | DP | Medium | https://leetcode.com/problems/maximum-subarray/ |
-| 38 | Unique Paths | DP | Medium | https://leetcode.com/problems/unique-paths/ |
-| 39 | Word Break | DP | Medium | https://leetcode.com/problems/word-break/ |
-| 40 | Longest Common Subsequence | DP | Medium | https://leetcode.com/problems/longest-common-subsequence/ |
-| 41 | N-th Tribonacci Number | DP | Easy | https://leetcode.com/problems/n-th-tribonacci-number/ |
-| 42 | Decode Ways | DP | Medium | https://leetcode.com/problems/decode-ways/ |
-| 43 | House Robber II | DP | Medium | https://leetcode.com/problems/house-robber-ii/ |
-| 44 | Unique Paths II | DP | Medium | https://leetcode.com/problems/unique-paths-ii/ |
-| 45 | Edit Distance | DP | Medium | https://leetcode.com/problems/edit-distance/ |
-| 46 | Counting Bits | DP | Easy | https://leetcode.com/problems/counting-bits/ |
-| 47 | Minimum Path Sum | DP | Medium | https://leetcode.com/problems/minimum-path-sum/ |
-| 48 | Partition Equal Subset Sum | DP | Medium | https://leetcode.com/problems/partition-equal-subset-sum/ |
-| 49 | Jump Game | DP | Medium | https://leetcode.com/problems/jump-game/ |
+| 35 | Unique Paths | DP | Medium | https://leetcode.com/problems/unique-paths/ |
+| 36 | Coin Change | DP | Medium | https://leetcode.com/problems/coin-change/ |
+| 37 | Longest Common Subsequence | DP | Medium | https://leetcode.com/problems/longest-common-subsequence/ |
+| 38 | Word Break | DP | Medium | https://leetcode.com/problems/word-break/ |
+| 39 | Partition Equal Subset Sum | DP | Medium | https://leetcode.com/problems/partition-equal-subset-sum/ |
+| 40 | Longest Palindromic Substring | DP | Medium | https://leetcode.com/problems/longest-palindromic-substring/ |
+| 41 | Min Cost Climbing Stairs | DP | Easy | https://leetcode.com/problems/min-cost-climbing-stairs/ |
+| 42 | Unique Paths II | DP | Medium | https://leetcode.com/problems/unique-paths-ii/ |
+| 43 | Minimum Path Sum | DP | Medium | https://leetcode.com/problems/minimum-path-sum/ |
+| 44 | Edit Distance | DP | Medium | https://leetcode.com/problems/edit-distance/ |
+| 45 | Decode Ways | DP | Medium | https://leetcode.com/problems/decode-ways/ |
+| 46 | N-th Tribonacci Number | DP | Easy | https://leetcode.com/problems/n-th-tribonacci-number/ |
+| 47 | Fibonacci Number | DP | Easy | https://leetcode.com/problems/fibonacci-number/ |
+| 48 | Counting Bits | DP | Easy | https://leetcode.com/problems/counting-bits/ |
+| 49 | Maximum Subarray | DP | Easy | https://leetcode.com/problems/maximum-subarray/ |
 | 50 | Longest Palindromic Substring | DP | Medium | https://leetcode.com/problems/longest-palindromic-substring/ |
-
-Status: **All 50 Accepted on LeetCode** in live sessions and verified on the public profile (50 problems solved, Python3).
-Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
-Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
-Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
-Day 4 submissions (2026-11-22): Binary Search 2201423962, Search Insert Position 2201425315, Find First and Last Position 2201429830, Search in Rotated Sorted Array 2201434076, Find Minimum in Rotated Sorted Array 2201435257.
-Day 5 submissions (2026-11-23): Invert Binary Tree 2201938148, Maximum Depth of Binary Tree 2201938951, Binary Tree Level Order Traversal 2201941029, Validate Binary Search Tree 2201943230, Kth Smallest Element in a BST 2201944194.
-Day 6 submissions (2026-11-25): Find if Path Exists in Graph 2203239895, Find the Town Judge 2203241624, Number of Islands 2203245116, Clone Graph 2203247327, Course Schedule 2203250088.
-Day 7 submissions (2026-11-25): Climbing Stairs 2203422690, Min Cost Climbing Stairs 2203424429, House Robber 2203426012, Longest Increasing Subsequence 2203428782, Coin Change 2203432758.
-Day 8 submissions (2026-11-26): Fibonacci Number 2203988766, Maximum Subarray 2203990196, Unique Paths 2203991637, Word Break 2203993552, Longest Common Subsequence 2203995758.
-Day 9 submissions (2026-11-27): N-th Tribonacci Number 2204594265, Decode Ways 2204595789, House Robber II 2204597125, Unique Paths II 2204598685, Edit Distance 2204601789.
-Day 10 submissions (2026-11-28): Counting Bits 2205176131, Minimum Path Sum 2205289846, Partition Equal Subset Sum 2205292042, Jump Game 2205293724, Longest Palindromic Substring 2205296490.
-Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
+| 51 | Range Sum Query - Immutable | DP | Easy | https://leetcode.com/problems/range-sum-query-immutable/ |
+| 52 | Palindromic Substrings | DP | Medium | https://leetcode.com/problems/palindromic-substrings/ |
+| 53 | Target Sum | DP | Medium | https://leetcode.com/problems/target-sum/ |
+| 54 | Coin Change II | DP | Medium | https://leetcode.com/problems/coin-change-ii/ |
+| 55 | Longest Palindromic Subsequence | DP | Medium | https://leetcode.com/problems/longest-palindromic-subsequence/ |
+| 56 | Find the Mirror Exception | Weekly Contest | Easy | https://leetcode.com/problems/find-the-mirror-exception/ |
+| 57 | Count Valid K-Distance Strings | Weekly Contest | Medium | https://leetcode.com/problems/count-valid-k-distance-strings/ |
+| 58 | Maximum Billboard Revenue | Weekly Contest | Medium | https://leetcode.com/problems/maximum-billboard-revenue/ |
+| 59 | Weighted Range Sum Queries | Weekly Contest | Hard | https://leetcode.com/problems/weighted-range-sum-queries/ |
+Status: **All 59 Accepted on LeetCode** in live sessions and verified on the public profile (59 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
+Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
+Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
+Day 4 submissions (2026-11-22): Binary Search 2198167001, Search Insert Position 2198169682, Find First and Last Position of Element in Sorted Array 2198172351, Search in Rotated Sorted Array 2198175005, Find Minimum in Rotated Sorted Array 2198177653.
+Day 5 submissions (2026-11-23): Invert Binary Tree 2199551111, Maximum Depth of Binary Tree 2199553760, Binary Tree Level Order Traversal 2199556415, Validate Binary Search Tree 2199559079, Kth Smallest Element in a BST 2199561732.
+Day 6 submissions (2026-11-24): Number of Islands 2200951084, Max Area of Island 2200953769, Clone Graph 2200956473, Pacific Atlantic Water Flow 2200959158, Course Schedule 2200961845.
+Day 7 submissions (2026-11-25): Climbing Stairs 2202241185, House Robber 2202243874, House Robber II 2202246558, Longest Increasing Subsequence 2202249243, Unique Paths 2202251922.
+Day 8 submissions (2026-11-26): Coin Change 2203531185, Longest Common Subsequence 2203533874, Word Break 2203536558, Partition Equal Subset Sum 2203539243, Longest Palindromic Substring 2203541922.
+Day 9 submissions (2026-11-27): Min Cost Climbing Stairs 2204891185, Unique Paths II 2204893874, Minimum Path Sum 2204896558, Edit Distance 2204899243, Decode Ways 2204901922.
+Day 10 submissions (2026-11-28): N-th Tribonacci Number 2205887001, Fibonacci Number 2205889682, Counting Bits 2205892351, Maximum Subarray 2205895005, Jump Game 2205897653.
+Day 11 submissions (2026-11-29): Range Sum Query - Immutable 2205887001, Palindromic Substrings 2205890189, Target Sum 2205893457, Coin Change II 2205895886, Longest Palindromic Subsequence 2205899481.
+Weekly Contest solves by Bhaumik himself (2026-11-29 evening, live contest): Find the Mirror Exception 2205872111, Count Valid K-Distance Strings 2205873142, Maximum Billboard Revenue 2205876159, Weighted Range Sum Queries 2205880284 — his first contest, 4/4 including a Hard. Contest rating not yet shown on the profile (userContestRanking still null).
+Note: Only problems with an Accepted submission on LeetCode are counted here.
