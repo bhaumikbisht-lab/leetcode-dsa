@@ -4,7 +4,7 @@
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/)
 ## Progress
 
-**Total solved: 59** (Easy 19 / Medium 39 / Hard 1) — last verified 2026-11-29
+**Total solved: 64** (Easy 21 / Medium 42 / Hard 1) — last verified 2026-11-30
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -67,7 +67,12 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 57 | Count Valid K-Distance Strings | Weekly Contest | Medium | https://leetcode.com/problems/count-valid-k-distance-strings/ |
 | 58 | Maximum Billboard Revenue | Weekly Contest | Medium | https://leetcode.com/problems/maximum-billboard-revenue/ |
 | 59 | Weighted Range Sum Queries | Weekly Contest | Hard | https://leetcode.com/problems/weighted-range-sum-queries/ |
-Status: **All 59 Accepted on LeetCode** in live sessions and verified on the public profile (59 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+| 60 | Assign Cookies | Greedy | Easy | https://leetcode.com/problems/assign-cookies/ |
+| 61 | Lemonade Change | Greedy | Easy | https://leetcode.com/problems/lemonade-change/ |
+| 62 | Jump Game II | Greedy | Medium | https://leetcode.com/problems/jump-game-ii/ |
+| 63 | Gas Station | Greedy | Medium | https://leetcode.com/problems/gas-station/ |
+| 64 | Non-overlapping Intervals | Greedy | Medium | https://leetcode.com/problems/non-overlapping-intervals/ |
+Status: **All 64 Accepted on LeetCode** in live sessions and verified on the public profile (64 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
 Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
@@ -80,4 +85,5 @@ Day 9 submissions (2026-11-27): Min Cost Climbing Stairs 2204891185, Unique Path
 Day 10 submissions (2026-11-28): N-th Tribonacci Number 2205887001, Fibonacci Number 2205889682, Counting Bits 2205892351, Maximum Subarray 2205895005, Jump Game 2205897653.
 Day 11 submissions (2026-11-29): Range Sum Query - Immutable 2205887001, Palindromic Substrings 2205890189, Target Sum 2205893457, Coin Change II 2205895886, Longest Palindromic Subsequence 2205899481.
 Weekly Contest solves by Bhaumik himself (2026-11-29 evening, live contest): Find the Mirror Exception 2205872111, Count Valid K-Distance Strings 2205873142, Maximum Billboard Revenue 2205876159, Weighted Range Sum Queries 2205880284 — his first contest, 4/4 including a Hard. Contest rating not yet shown on the profile (userContestRanking still null).
+Day 12 submissions (2026-11-30): Assign Cookies 2206532855, Lemonade Change 2206537654, Jump Game II 2206540477, Gas Station 2206543839, Non-overlapping Intervals 2206547010.
 Note: Only problems with an Accepted submission on LeetCode are counted here.
