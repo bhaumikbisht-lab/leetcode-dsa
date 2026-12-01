@@ -4,7 +4,7 @@
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/)
 ## Progress
 
-**Total solved: 64** (Easy 21 / Medium 42 / Hard 1) — last verified 2026-11-30
+**Total solved: 69** (Easy 21 / Medium 46 / Hard 2) — last verified 2026-12-01
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -72,7 +72,12 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 62 | Jump Game II | Greedy | Medium | https://leetcode.com/problems/jump-game-ii/ |
 | 63 | Gas Station | Greedy | Medium | https://leetcode.com/problems/gas-station/ |
 | 64 | Non-overlapping Intervals | Greedy | Medium | https://leetcode.com/problems/non-overlapping-intervals/ |
-Status: **All 64 Accepted on LeetCode** in live sessions and verified on the public profile (64 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+| 65 | Best Time to Buy and Sell Stock II | Greedy | Medium | https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/ |
+| 66 | Partition Labels | Greedy | Medium | https://leetcode.com/problems/partition-labels/ |
+| 67 | Merge Intervals | Greedy | Medium | https://leetcode.com/problems/merge-intervals/ |
+| 68 | Task Scheduler | Greedy | Medium | https://leetcode.com/problems/task-scheduler/ |
+| 69 | Candy | Greedy | Hard | https://leetcode.com/problems/candy/ |
+Status: **All 69 Accepted on LeetCode** in live sessions and verified on the public profile (69 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
 Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
@@ -86,4 +91,5 @@ Day 10 submissions (2026-11-28): N-th Tribonacci Number 2205887001, Fibonacci Nu
 Day 11 submissions (2026-11-29): Range Sum Query - Immutable 2205887001, Palindromic Substrings 2205890189, Target Sum 2205893457, Coin Change II 2205895886, Longest Palindromic Subsequence 2205899481.
 Weekly Contest solves by Bhaumik himself (2026-11-29 evening, live contest): Find the Mirror Exception 2205872111, Count Valid K-Distance Strings 2205873142, Maximum Billboard Revenue 2205876159, Weighted Range Sum Queries 2205880284 — his first contest, 4/4 including a Hard. Contest rating not yet shown on the profile (userContestRanking still null).
 Day 12 submissions (2026-11-30): Assign Cookies 2206532855, Lemonade Change 2206537654, Jump Game II 2206540477, Gas Station 2206543839, Non-overlapping Intervals 2206547010.
+Day 13 submissions (2026-12-01): Best Time to Buy and Sell Stock II 2207211575, Partition Labels 2207214050, Merge Intervals 2207216309, Task Scheduler 2207218421, Candy 2207246986 (Candy TLE'd twice first — 2207220860, 2207221252 — because the second loop had been entered nested inside the first during line-by-line entry; re-entered cleanly and Accepted 1006/1006 on retry).
 Note: Only problems with an Accepted submission on LeetCode are counted here.
