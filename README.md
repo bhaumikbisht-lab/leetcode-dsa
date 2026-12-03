@@ -2,7 +2,7 @@
 
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
 
-**Total solved: 74** (Easy 22 / Medium 50 / Hard 2) — last verified 2026-12-02
+**Total solved: 79** (Easy 23 / Medium 54 / Hard 2) — last verified 2026-12-03
 
 ## Problems
 
@@ -82,7 +82,12 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 72 | Permutations | Backtracking | Medium | https://leetcode.com/problems/permutations/ |
 | 73 | Combination Sum | Backtracking | Medium | https://leetcode.com/problems/combination-sum/ |
 | 74 | Generate Parentheses | Backtracking | Medium | https://leetcode.com/problems/generate-parentheses/ |
-Status: **All 74 Accepted on LeetCode** in live sessions and verified on the public profile (74 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+| 75 | Sum of All Subset XOR Totals | Backtracking | Easy | https://leetcode.com/problems/sum-of-all-subset-xor-totals/ |
+| 76 | Combinations | Backtracking | Medium | https://leetcode.com/problems/combinations/ |
+| 77 | Letter Combinations of a Phone Number | Backtracking | Medium | https://leetcode.com/problems/letter-combinations-of-a-phone-number/ |
+| 78 | Combination Sum II | Backtracking | Medium | https://leetcode.com/problems/combination-sum-ii/ |
+| 79 | Subsets II | Backtracking | Medium | https://leetcode.com/problems/subsets-ii/ |
+Status: **All 79 Accepted on LeetCode** in live sessions and verified on the public profile (79 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
 Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
@@ -98,4 +103,5 @@ Weekly Contest solves by Bhaumik himself (2026-11-29 evening, live contest): Fin
 Day 12 submissions (2026-11-30): Assign Cookies 2206532855, Lemonade Change 2206537654, Jump Game II 2206540477, Gas Station 2206543839, Non-overlapping Intervals 2206547010.
 Day 13 submissions (2026-12-01): Best Time to Buy and Sell Stock II 2207211575, Partition Labels 2207214050, Merge Intervals 2207216309, Task Scheduler 2207218421, Candy 2207246986 (Candy TLE'd twice first — 2207220860, 2207221252 — because the second loop had been entered nested inside the first during line-by-line entry; re-entered cleanly and Accepted 1006/1006 on retry).
 Day 14 submissions (2026-12-02): Binary Watch 2207989001, Subsets 2207992586, Permutations 2207997759, Combination Sum 2208003363, Generate Parentheses 2208010188.
+Day 15 submissions (2026-12-03): Sum of All Subset XOR Totals 2208832413, Combinations 2208835208, Letter Combinations of a Phone Number 2208841484, Combination Sum II 2208845495, Subsets II 2208849131.
 Note: Only problems with an Accepted submission on LeetCode are counted here.
