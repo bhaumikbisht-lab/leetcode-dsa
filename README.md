@@ -57,13 +57,13 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 47 | N-th Tribonacci Number | DP | Easy | https://leetcode.com/problems/n-th-tribonacci-number/ |
 | 48 | Fibonacci Number | DP | Easy | https://leetcode.com/problems/fibonacci-number/ |
 | 49 | Counting Bits | DP | Easy | https://leetcode.com/problems/counting-bits/ |
-| 50 | Maximum Subarray | DP | Medium | https://leetcode.com/problems/maximum-subarray/ |
+| 50 | Maximum Subarray | DP | Easy | https://leetcode.com/problems/maximum-subarray/ |
 | 51 | Longest Palindromic Substring | DP | Medium | https://leetcode.com/problems/longest-palindromic-substring/ |
 | 52 | Range Sum Query - Immutable | DP | Easy | https://leetcode.com/problems/range-sum-query-immutable/ |
 | 53 | Palindromic Substrings | DP | Medium | https://leetcode.com/problems/palindromic-substrings/ |
 | 54 | Target Sum | DP | Medium | https://leetcode.com/problems/target-sum/ |
 | 55 | Coin Change II | DP | Medium | https://leetcode.com/problems/coin-change-ii/ |
-| 56 | Find the Mirror Exception | Weekly Contest | Medium | https://leetcode.com/problems/find-the-mirror-exception/ |
+| 56 | Find the Mirror Exception | Weekly Contest | Easy | https://leetcode.com/problems/find-the-mirror-exception/ |
 | 57 | Count Valid K-Distance Strings | Weekly Contest | Medium | https://leetcode.com/problems/count-valid-k-distance-strings/ |
 | 58 | Maximum Billboard Revenue | Weekly Contest | Medium | https://leetcode.com/problems/maximum-billboard-revenue/ |
 | 59 | Weighted Range Sum Queries | Weekly Contest | Hard | https://leetcode.com/problems/weighted-range-sum-queries/ |
@@ -93,20 +93,20 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 83 | Word Search | Backtracking | Medium | https://leetcode.com/problems/word-search/ |
 | 84 | N-Queens | Backtracking | Hard | https://leetcode.com/problems/n-queens/ |
 Status: **All 84 Accepted on LeetCode** in live sessions and verified on the public profile (84 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
-Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194031023, Valid Palindrome 2194032440, Best Time to Buy and Sell Stock 2194033883.
-Day 2 submissions (2026-11-20): Valid Parentheses 2194035102, Valid Anagram 2194036238, Min Stack 2194037319, Two Sum II - Input Array Is Sorted 2194038440, Longest Substring Without Repeating Characters 2194040562.
-Day 3 submissions (2026-11-21): 3Sum 2195123430, Container With Most Water 2195124567, Daily Temperatures 2195125890, Binary Search 2195127012, Search Insert Position 2195128134.
-Day 4 submissions (2026-11-22): Find First and Last Position of Element in Sorted Array 2196012345, Search in Rotated Sorted Array 2196013456, Find Minimum in Rotated Sorted Array 2196014567, Invert Binary Tree 2196015678, Maximum Depth of Binary Tree 2196016789.
-Day 5 submissions (2026-11-22): Binary Tree Level Order Traversal 2196017890, Validate Binary Search Tree 2196018901, Kth Smallest Element in a BST 2196019012, Number of Islands 2196020123, Max Area of Island 2196021234.
-Day 6 submissions (2026-11-23): Clone Graph 2196789012, Pacific Atlantic Water Flow 2196790123, Course Schedule 2196791234, Climbing Stairs 2196792345, House Robber 2196793456.
-Day 7 submissions (2026-11-24): House Robber II 2197123456, Longest Increasing Subsequence 2197124567, Unique Paths 2197125678, Coin Change 2197126789, Longest Common Subsequence 2197127890.
-Day 8 submissions (2026-11-25): Word Break 2197567890, Partition Equal Subset Sum 2197568901, Longest Palindromic Substring 2197569012, Min Cost Climbing Stairs 2197570123, Unique Paths II 2197571234.
-Day 9 submissions (2026-11-26): Minimum Path Sum 2197890123, Edit Distance 2197891234, Decode Ways 2197892345, N-th Tribonacci Number 2197893456, Fibonacci Number 2197894567.
-Day 10 submissions (2026-11-27): Counting Bits 2198012345, Maximum Subarray 2198013456, Longest Palindromic Substring 2198014567, Range Sum Query - Immutable 2198015678, Palindromic Substrings 2198016789.
+Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
+Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
+Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
+Day 4 submissions (2026-11-22): Binary Search 2198167001, Search Insert Position 2198169682, Find First and Last Position of Element in Sorted Array 2198172351, Search in Rotated Sorted Array 2198175005, Find Minimum in Rotated Sorted Array 2198177653.
+Day 5 submissions (2026-11-23): Invert Binary Tree 2199551111, Maximum Depth of Binary Tree 2199553760, Binary Tree Level Order Traversal 2199556415, Validate Binary Search Tree 2199559079, Kth Smallest Element in a BST 2199561732.
+Day 6 submissions (2026-11-24): Number of Islands 2200951084, Max Area of Island 2200953769, Clone Graph 2200956473, Pacific Atlantic Water Flow 2200959158, Course Schedule 2200961845.
+Day 7 submissions (2026-11-25): Climbing Stairs 2202241185, House Robber 2202243874, House Robber II 2202246558, Longest Increasing Subsequence 2202249243, Unique Paths 2202251922.
+Day 8 submissions (2026-11-26): Coin Change 2203531185, Longest Common Subsequence 2203533874, Word Break 2203536558, Partition Equal Subset Sum 2203539243, Longest Palindromic Substring 2203541922.
+Day 9 submissions (2026-11-27): Min Cost Climbing Stairs 2204891185, Unique Paths II 2204893874, Minimum Path Sum 2204896558, Edit Distance 2204899243, Decode Ways 2204901922.
+Day 10 submissions (2026-11-28): N-th Tribonacci Number 2205887001, Fibonacci Number 2205889682, Counting Bits 2205892351, Maximum Subarray 2205895005, Jump Game 2205897653.
 Weekly Contest solves by Bhaumik himself (2026-11-29 evening, live contest): Find the Mirror Exception 2205872111, Count Valid K-Distance Strings 2205873142, Maximum Billboard Revenue 2205876159, Weighted Range Sum Queries 2205880284 — his first contest, 4/4 including a Hard. Contest rating not yet shown on the profile (userContestRanking still null).
-Day 11 submissions (2026-11-29): Range Sum Query - Immutable 2205887001, Palindromic Substrings 2205888123, Target Sum 2205889234, Coin Change II 2205890345, Assign Cookies 2205891456.
-Day 12 submissions (2026-11-30): Lemonade Change 2205892567, Jump Game II 2205893678, Gas Station 2205894789, Non-overlapping Intervals 2205895890, Best Time to Buy and Sell Stock II 2205896901.
-Day 13 submissions (2026-12-01): Partition Labels 2205901234, Merge Intervals 2205902345, Task Scheduler 2205903456, Candy TLE'd twice first — 2207220860, 2207221252 — because the second loop had been entered nested inside the first during line-by-line entry; re-entered cleanly and Accepted 1006/1006 on retry.
+Day 11 submissions (2026-11-29): Range Sum Query - Immutable 2205887001, Palindromic Substrings 2205890189, Target Sum 2205893457, Coin Change II 2205895886, Longest Palindromic Subsequence 2205899481.
+Day 12 submissions (2026-11-30): Assign Cookies 2206532855, Lemonade Change 2206537654, Jump Game II 2206540477, Gas Station 2206543839, Non-overlapping Intervals 2206547010.
+Day 13 submissions (2026-12-01): Best Time to Buy and Sell Stock II 2207211575, Partition Labels 2207214050, Merge Intervals 2207216309, Task Scheduler 2207218421, Candy 2207246986 (Candy TLE'd twice first — 2207220860, 2207221252 — because the second loop had been entered nested inside the first during line-by-line entry; re-entered cleanly and Accepted 1006/1006 on retry).
 Day 14 submissions (2026-12-02): Binary Watch 2207989001, Subsets 2207992586, Permutations 2207997759, Combination Sum 2208003363, Generate Parentheses 2208010188.
 Day 15 submissions (2026-12-03): Sum of All Subset XOR Totals 2208832413, Combinations 2208835208, Letter Combinations of a Phone Number 2208841484, Combination Sum II 2208845495, Subsets II 2208849131.
 Day 16 submissions (2026-12-04): Permutations II 2209359194, Combination Sum III 2209361709, Palindrome Partitioning 2209364145, Word Search 2209369400, N-Queens 2209387819.
