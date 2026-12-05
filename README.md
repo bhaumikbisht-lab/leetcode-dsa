@@ -2,7 +2,7 @@
 
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
 
-**Total solved: 84** (Easy 23 / Medium 58 / Hard 3) — last verified 2026-12-04
+**Total solved: 89** (Easy 28 / Medium 58 / Hard 3) — last verified 2026-12-05
 
 ## Problems
 
@@ -92,7 +92,12 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 82 | Palindrome Partitioning | Backtracking | Medium | https://leetcode.com/problems/palindrome-partitioning/ |
 | 83 | Word Search | Backtracking | Medium | https://leetcode.com/problems/word-search/ |
 | 84 | N-Queens | Backtracking | Hard | https://leetcode.com/problems/n-queens/ |
-Status: **All 84 Accepted on LeetCode** in live sessions and verified on the public profile (84 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+| 85 | Valid Anagram | Hashing | Easy | https://leetcode.com/problems/valid-anagram/ |
+| 86 | Move Zeroes | Two Pointers | Easy | https://leetcode.com/problems/move-zeroes/ |
+| 87 | Reverse Linked List | Linked List | Easy | https://leetcode.com/problems/reverse-linked-list/ |
+| 88 | Symmetric Tree | Trees | Easy | https://leetcode.com/problems/symmetric-tree/ |
+| 89 | Single Number | Bit Manipulation | Easy | https://leetcode.com/problems/single-number/ |
+Status: **All 89 Accepted on LeetCode** in live sessions and verified on the public profile (89 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
 Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
@@ -110,4 +115,5 @@ Day 13 submissions (2026-12-01): Best Time to Buy and Sell Stock II 2207211575, 
 Day 14 submissions (2026-12-02): Binary Watch 2207989001, Subsets 2207992586, Permutations 2207997759, Combination Sum 2208003363, Generate Parentheses 2208010188.
 Day 15 submissions (2026-12-03): Sum of All Subset XOR Totals 2208832413, Combinations 2208835208, Letter Combinations of a Phone Number 2208841484, Combination Sum II 2208845495, Subsets II 2208849131.
 Day 16 submissions (2026-12-04): Permutations II 2209359194, Combination Sum III 2209361709, Palindrome Partitioning 2209364145, Word Search 2209369400, N-Queens 2209387819.
+Day 17 submissions (2026-12-05, all Easy at the user's request — no Medium/Hard today): Valid Anagram 2209772310, Move Zeroes 2209774741, Reverse Linked List 2209778637, Symmetric Tree 2209783720, Single Number 2209785085.
 Note: Only problems with an Accepted submission on LeetCode are counted here.
