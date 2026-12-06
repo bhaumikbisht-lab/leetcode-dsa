@@ -2,7 +2,7 @@
 
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
 
-**Total solved: 89** (Easy 28 / Medium 58 / Hard 3) — last verified 2026-12-05
+**Total solved: 97** (Easy 36 / Medium 58 / Hard 3) — last verified 2026-12-06
 
 ## Problems
 
@@ -97,7 +97,17 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 87 | Reverse Linked List | Linked List | Easy | https://leetcode.com/problems/reverse-linked-list/ |
 | 88 | Symmetric Tree | Trees | Easy | https://leetcode.com/problems/symmetric-tree/ |
 | 89 | Single Number | Bit Manipulation | Easy | https://leetcode.com/problems/single-number/ |
-Status: **All 89 Accepted on LeetCode** in live sessions and verified on the public profile (89 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+| 90 | Roman to Integer | Strings | Easy | https://leetcode.com/problems/roman-to-integer/ |
+| 91 | Longest Common Prefix | Strings | Easy | https://leetcode.com/problems/longest-common-prefix/ |
+| 92 | Merge Two Sorted Lists | Linked List | Easy | https://leetcode.com/problems/merge-two-sorted-lists/ |
+| 93 | Remove Duplicates from Sorted Array | Two Pointers | Easy | https://leetcode.com/problems/remove-duplicates-from-sorted-array/ |
+| 94 | Plus One | Arrays | Easy | https://leetcode.com/problems/plus-one/ |
+| 95 | Sqrt(x) | Binary Search | Easy | https://leetcode.com/problems/sqrtx/ |
+| 96 | Pascal's Triangle | DP | Easy | https://leetcode.com/problems/pascals-triangle/ |
+
+| 97 | Majority Element | Hashing | Easy | https://leetcode.com/problems/majority-element/ |
+
+Status: **All 97 Accepted on LeetCode** in live sessions and verified on the public profile (97 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
 Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
@@ -116,4 +126,5 @@ Day 14 submissions (2026-12-02): Binary Watch 2207989001, Subsets 2207992586, Pe
 Day 15 submissions (2026-12-03): Sum of All Subset XOR Totals 2208832413, Combinations 2208835208, Letter Combinations of a Phone Number 2208841484, Combination Sum II 2208845495, Subsets II 2208849131.
 Day 16 submissions (2026-12-04): Permutations II 2209359194, Combination Sum III 2209361709, Palindrome Partitioning 2209364145, Word Search 2209369400, N-Queens 2209387819.
 Day 17 submissions (2026-12-05, all Easy at the user's request — no Medium/Hard today): Valid Anagram 2209772310, Move Zeroes 2209774741, Reverse Linked List 2209778637, Symmetric Tree 2209783720, Single Number 2209785085.
+Day 18 submissions (2026-12-06, 8 Easy at the user's request — no Medium/Hard today): Roman to Integer 2210950828, Longest Common Prefix 2210952686, Merge Two Sorted Lists 2210956925, Remove Duplicates from Sorted Array 2210958533, Plus One 2210960118, Sqrt(x) 2210961865, Pascal's Triangle 2210963585, Majority Element 2210965282.
 Note: Only problems with an Accepted submission on LeetCode are counted here.
