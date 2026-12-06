@@ -104,7 +104,6 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 94 | Plus One | Arrays | Easy | https://leetcode.com/problems/plus-one/ |
 | 95 | Sqrt(x) | Binary Search | Easy | https://leetcode.com/problems/sqrtx/ |
 | 96 | Pascal's Triangle | DP | Easy | https://leetcode.com/problems/pascals-triangle/ |
-
 | 97 | Majority Element | Hashing | Easy | https://leetcode.com/problems/majority-element/ |
 
 Status: **All 97 Accepted on LeetCode** in live sessions and verified on the public profile (97 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
