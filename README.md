@@ -2,7 +2,7 @@
 
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
 
-**Total solved: 97** (Easy 36 / Medium 58 / Hard 3) — last verified 2026-12-06
+**Total solved: 105** (Easy 44 / Medium 58 / Hard 3) — last verified 2026-12-07
 
 ## Problems
 
@@ -105,8 +105,16 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 95 | Sqrt(x) | Binary Search | Easy | https://leetcode.com/problems/sqrtx/ |
 | 96 | Pascal's Triangle | DP | Easy | https://leetcode.com/problems/pascals-triangle/ |
 | 97 | Majority Element | Hashing | Easy | https://leetcode.com/problems/majority-element/ |
+| 98 | Palindrome Number | Strings | Easy | https://leetcode.com/problems/palindrome-number/ |
+| 99 | Find the Index of the First Occurrence in a String | Strings | Easy | https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/ |
+| 100 | Length of Last Word | Strings | Easy | https://leetcode.com/problems/length-of-last-word/ |
+| 101 | Reverse String | Strings | Easy | https://leetcode.com/problems/reverse-string/ |
+| 102 | Happy Number | Hashing | Easy | https://leetcode.com/problems/happy-number/ |
+| 103 | Contains Duplicate II | Hashing | Easy | https://leetcode.com/problems/contains-duplicate-ii/ |
+| 104 | Middle of the Linked List | Linked List | Easy | https://leetcode.com/problems/middle-of-the-linked-list/ |
+| 105 | Diameter of Binary Tree | Trees | Easy | https://leetcode.com/problems/diameter-of-binary-tree/ |
 
-Status: **All 97 Accepted on LeetCode** in live sessions and verified on the public profile (97 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 105 Accepted on LeetCode** in live sessions and verified on the public profile (105 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-19): Two Sum 2194026839, Contains Duplicate 2194029645, Group Anagrams 2194033004, Valid Palindrome 2194035908, Two Sum II - Input Array Is Sorted 2194038577.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2195423601, Valid Parentheses 2195426550, Longest Substring Without Repeating Characters 2195429317, Container With Most Water 2195432011, 3Sum 2195435014.
 Day 3 submissions (2026-11-21): Min Stack 2196801152, Linked List Cycle 2196803804, Daily Temperatures 2196806478, Remove Nth Node From End of List 2196809146, Add Two Numbers 2196811789.
@@ -126,4 +134,5 @@ Day 15 submissions (2026-12-03): Sum of All Subset XOR Totals 2208832413, Combin
 Day 16 submissions (2026-12-04): Permutations II 2209359194, Combination Sum III 2209361709, Palindrome Partitioning 2209364145, Word Search 2209369400, N-Queens 2209387819.
 Day 17 submissions (2026-12-05, all Easy at the user's request — no Medium/Hard today): Valid Anagram 2209772310, Move Zeroes 2209774741, Reverse Linked List 2209778637, Symmetric Tree 2209783720, Single Number 2209785085.
 Day 18 submissions (2026-12-06, 8 Easy at the user's request — no Medium/Hard today): Roman to Integer 2210950828, Longest Common Prefix 2210952686, Merge Two Sorted Lists 2210956925, Remove Duplicates from Sorted Array 2210958533, Plus One 2210960118, Sqrt(x) 2210961865, Pascal's Triangle 2210963585, Majority Element 2210965282.
+Day 19 submissions (2026-12-07, 8 Easy at the user's request — no Medium/Hard today): Palindrome Number 2211601468, Find the Index of the First Occurrence in a String 2211603012, Length of Last Word 2211604668, Reverse String 2211606048, Happy Number 2211607396, Contains Duplicate II 2211608763, Middle of the Linked List 2211610165, Diameter of Binary Tree 2211612561.
 Note: Only problems with an Accepted submission on LeetCode are counted here.
