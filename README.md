@@ -2,7 +2,7 @@
 
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
 
-**Total solved: 117** (Easy 51 / Medium 60 / Hard 6) — last verified 2026-12-10
+**Total solved: 122** (Easy 56 / Medium 60 / Hard 6) — last verified 2026-12-10
 
 ## Problems
 
@@ -125,8 +125,13 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 115 | N-Queens II | Backtracking | Hard | https://leetcode.com/problems/n-queens-ii/ |
 | 116 | Word Search II | Backtracking | Hard | https://leetcode.com/problems/word-search-ii/ |
 | 117 | Sudoku Solver | Backtracking | Hard | https://leetcode.com/problems/sudoku-solver/ |
+| 118 | Ransom Note | Hashing | Easy | https://leetcode.com/problems/ransom-note/ |
+| 119 | Remove Duplicates from Sorted List | Linked List | Easy | https://leetcode.com/problems/remove-duplicates-from-sorted-list/ |
+| 120 | Merge Sorted Array | Arrays | Easy | https://leetcode.com/problems/merge-sorted-array/ |
+| 121 | Number of 1 Bits | Bit Manipulation | Easy | https://leetcode.com/problems/number-of-1-bits/ |
+| 122 | Same Tree | Trees | Easy | https://leetcode.com/problems/same-tree/ |
 
-Status: **117 Accepted on LeetCode** in live sessions and verified on the public profile (117 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **122 Accepted on LeetCode** in live sessions and verified on the public profile (122 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-19): Two Sum 2017335480, Contains Duplicate 2017401303, Valid Anagram 2017403046, Group Anagrams 2017460108, Valid Palindrome 2017481010.
 Day 2 submissions (2026-11-20): Two Sum II 2018611114, Best Time to Buy and Sell Stock 2018612789, Valid Parentheses 2018614450, Longest Substring Without Repeating Characters 2018620079, Container With Most Water 2018622070.
 Day 3 submissions (2026-11-21): 3Sum 2019941984, Min Stack 2019943760, Linked List Cycle 2019950222, Daily Temperatures 2019952202, Remove Nth Node From End of List 2019954175.
@@ -148,4 +153,5 @@ Day 18 submissions (2026-12-06): Merge Intervals 2209751010, Insert Interval 220
 Day 19 submissions (2026-12-07, 8 Easy at the user's request — no Medium/Hard today): Palindrome Number 2211601468, Find the Index of the First Occurrence in a String 2211603012, Length of Last Word 2211604668, Reverse String 2211606048, Happy Number 2211607396, Contains Duplicate II 2211608763, Middle of the Linked List 2211610165, Diameter of Binary Tree 2211612561.
 Day 20 submissions (2026-12-08, 7 Easy at the user's request — no Medium/Hard today): Valid Palindrome II 2212535453, First Unique Character in a String 2212537712, Missing Number 2212539432, Fizz Buzz 2212542825, Isomorphic Strings 2212545508, Squares of a Sorted Array 2212549461, Binary Tree Inorder Traversal 2212552339.
 Day 21 submissions (2026-12-10, Backtracking finale — 2 Medium / 3 Hard): Letter Case Permutation 2213749641, Restore IP Addresses 2213752604, N-Queens II 2213755721, Word Search II 2213759882, Sudoku Solver 2213764628.
+Day 22 submissions (2026-12-10, 5 Easy — new Easy-only rule): Ransom Note 2214126789, Remove Duplicates from Sorted List 2214129170, Merge Sorted Array 2214132022, Number of 1 Bits 2214133288, Same Tree 2214135873.
 Note: Only problems with an Accepted submission on LeetCode are counted here.
