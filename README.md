@@ -2,7 +2,7 @@
 
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
 
-**Total solved: 127** (Easy 61 / Medium 60 / Hard 6) — last verified 2026-12-11
+**Total solved: 132** (Easy 66 / Medium 60 / Hard 6) — last verified 2026-12-12
 
 ## Problems
 
@@ -135,6 +135,11 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 125 | Intersection of Two Arrays | Hashing | Easy | https://leetcode.com/problems/intersection-of-two-arrays/ |
 | 126 | Power of Two | Bit Manipulation | Easy | https://leetcode.com/problems/power-of-two/ |
 | 127 | Palindrome Linked List | Linked List | Easy | https://leetcode.com/problems/palindrome-linked-list/ |
+| 128 | Intersection of Two Linked Lists | Linked List | Easy | https://leetcode.com/problems/intersection-of-two-linked-lists/ |
+| 129 | Balanced Binary Tree | Trees | Easy | https://leetcode.com/problems/balanced-binary-tree/ |
+| 130 | Find the Difference | Hashing | Easy | https://leetcode.com/problems/find-the-difference/ |
+| 131 | Power of Four | Bit Manipulation | Easy | https://leetcode.com/problems/power-of-four/ |
+| 132 | Find All Numbers Disappeared in an Array | Arrays | Easy | https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/ |
 
 ## About
 Daily LeetCode streak and progress. Latest verified totals: 127 solved (Easy 61 / Medium 60 / Hard 6) on the public profile (last verified 2026-12-11). Each problem above is linked to its LeetCode page; solution code lives in the matching topic folder.
@@ -163,7 +168,8 @@ Daily LeetCode streak and progress. Latest verified totals: 127 solved (Easy 61 
 - Day 21 (2026-12-09): Word Search II, Palindrome Partitioning, Longest Palindromic Subsequence, Edit Distance, Distinct Subsequences
 - Day 22 (2026-12-10): Count Vowels Permutation, Alien Dictionary, Reverse Integer, Palindrome Number, Reverse Bits, Missing Number, Reverse String, Fizz Buzz, Add Binary, Add Digits
 Day 23 submissions (2026-12-11, 5 Easy): Remove Element 2214640020, Convert Sorted Array to Binary Search Tree 2214642434, Intersection of Two Arrays 2214644332, Power of Two 2214645623, Palindrome Linked List 2214648706.
+Day 24 submissions (2026-12-12, 5 Easy): Intersection of Two Linked Lists 2215083373, Balanced Binary Tree 2215084215, Find the Difference 2215084606, Power of Four 2215084879, Find All Numbers Disappeared in an Array 2215085493.
 Note: Daily Progress lists what was solved each day; it may repeat problems solved on earlier days (e.g. Day 21 repeats some Day 8 problems, Day 22 repeats some Day 4 problems). The table above is the authoritative unique-problem list.
 
 ## Verified Submissions (2026-12-11)
-Status: **All 127 Accepted on LeetCode** in live sessions and verified on the public profile (127 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 132 Accepted on LeetCode** in live sessions and verified on the public profile (132 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
