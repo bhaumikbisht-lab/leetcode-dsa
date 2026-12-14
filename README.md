@@ -2,7 +2,7 @@
 
 Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
 
-**Total solved: 137** (Easy 71 / Medium 60 / Hard 6) — last verified 2026-12-13
+**Total solved: 142** (Easy 76 / Medium 60 / Hard 6) — last verified 2026-12-14
 
 ## Problems
 
@@ -145,6 +145,11 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 135 | Flood Fill | Graphs | Easy | https://leetcode.com/problems/flood-fill/ |
 | 136 | Jewels and Stones | Hashing | Easy | https://leetcode.com/problems/jewels-and-stones/ |
 | 137 | Merge Two Binary Trees | Trees | Easy | https://leetcode.com/problems/merge-two-binary-trees/ |
+| 138 | Max Consecutive Ones | Arrays | Easy | https://leetcode.com/problems/max-consecutive-ones/ |
+| 139 | Minimum Absolute Difference in BST | Trees | Easy | https://leetcode.com/problems/minimum-absolute-difference-in-bst/ |
+| 140 | Distribute Candies | Hashing | Easy | https://leetcode.com/problems/distribute-candies/ |
+| 141 | Binary Number with Alternating Bits | Bit Manipulation | Easy | https://leetcode.com/problems/binary-number-with-alternating-bits/ |
+| 142 | Backspace String Compare | Stack | Easy | https://leetcode.com/problems/backspace-string-compare/ |
 
 ## About
 Daily LeetCode streak and progress. Latest verified totals: 127 solved (Easy 61 / Medium 60 / Hard 6) on the public profile (last verified 2026-12-11). Each problem above is linked to its LeetCode page; solution code lives in the matching topic folder.
@@ -175,7 +180,8 @@ Daily LeetCode streak and progress. Latest verified totals: 127 solved (Easy 61 
 Day 23 submissions (2026-12-11, 5 Easy): Remove Element 2214640020, Convert Sorted Array to Binary Search Tree 2214642434, Intersection of Two Arrays 2214644332, Power of Two 2214645623, Palindrome Linked List 2214648706.
 Day 24 submissions (2026-12-12, 5 Easy): Intersection of Two Linked Lists 2215083373, Balanced Binary Tree 2215084215, Find the Difference 2215084606, Power of Four 2215084879, Find All Numbers Disappeared in an Array 2215085493.
 Day 25 submissions (2026-12-13, 5 Easy): Third Maximum Number 2216149242, Next Greater Element I 2216150395, Flood Fill 2216152497, Jewels and Stones 2216153181, Merge Two Binary Trees 2216154818.
+Day 26 submissions (2026-12-14, 5 Easy): Max Consecutive Ones 2216899520, Minimum Absolute Difference in BST 2216902031, Distribute Candies 2216902707, Binary Number with Alternating Bits 2216903610, Backspace String Compare 2216905479.
 Note: Daily Progress lists what was solved each day; it may repeat problems solved on earlier days (e.g. Day 21 repeats some Day 8 problems, Day 22 repeats some Day 4 problems). The table above is the authoritative unique-problem list.
 
 ## Verified Submissions (2026-12-11)
-Status: **All 137 Accepted on LeetCode** in live sessions and verified on the public profile (137 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 142 Accepted on LeetCode** in live sessions and verified on the public profile (142 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
