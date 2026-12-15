@@ -1,134 +1,134 @@
 # LeetCode DSA Journey — Bhaumik Bisht
 
-Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/) — all solutions in this repo are my own Accepted submissions, written after solving each problem on LeetCode.
+Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhaumikb07/)
 
-**Total solved: 142** (Easy 76 / Medium 60 / Hard 6) — last verified 2026-12-14
+## Progress
 
-## Problems
+**Total solved: 147** (Easy 81 / Medium 60 / Hard 6) — last verified 2026-12-15
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
 | 1 | Two Sum | Arrays + Hashing | Easy | https://leetcode.com/problems/two-sum/ |
 | 2 | Contains Duplicate | Arrays + Hashing | Easy | https://leetcode.com/problems/contains-duplicate/ |
-| 3 | Valid Anagram | Arrays + Hashing | Easy | https://leetcode.com/problems/valid-anagram/ |
-| 4 | Group Anagrams | Arrays + Hashing | Medium | https://leetcode.com/problems/group-anagrams/ |
-| 5 | Valid Palindrome | Arrays + Hashing | Easy | https://leetcode.com/problems/valid-palindrome/ |
-| 6 | Two Sum II - Input Array Is Sorted | Arrays + Hashing | Medium | https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/ |
-| 7 | Best Time to Buy and Sell Stock | Arrays + Hashing | Easy | https://leetcode.com/problems/best-time-to-buy-and-sell-stock/ |
-| 8 | Valid Parentheses | Stack | Easy | https://leetcode.com/problems/valid-parentheses/ |
-| 9 | Longest Substring Without Repeating Characters | Sliding Window | Medium | https://leetcode.com/problems/longest-substring-without-repeating-characters/ |
-| 10 | Container With Most Water | Two Pointers | Medium | https://leetcode.com/problems/container-with-most-water/ |
-| 11 | 3Sum | Two Pointers | Medium | https://leetcode.com/problems/3sum/ |
-| 12 | Min Stack | Stack | Medium | https://leetcode.com/problems/min-stack/ |
-| 13 | Linked List Cycle | Linked List | Easy | https://leetcode.com/problems/linked-list-cycle/ |
-| 14 | Daily Temperatures | Stack | Medium | https://leetcode.com/problems/daily-temperatures/ |
-| 15 | Remove Nth Node From End of List | Linked List | Medium | https://leetcode.com/problems/remove-nth-node-from-end-of-list/ |
-| 16 | Add Two Numbers | Linked List | Medium | https://leetcode.com/problems/add-two-numbers/ |
-| 17 | Binary Search | Binary Search | Easy | https://leetcode.com/problems/binary-search/ |
-| 18 | Search Insert Position | Binary Search | Easy | https://leetcode.com/problems/search-insert-position/ |
-| 19 | Find First and Last Position of Element in Sorted Array | Binary Search | Medium | https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/ |
-| 20 | Search in Rotated Sorted Array | Binary Search | Medium | https://leetcode.com/problems/search-in-rotated-sorted-array/ |
-| 21 | Find Minimum in Rotated Sorted Array | Binary Search | Medium | https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/ |
-| 22 | Invert Binary Tree | Trees | Easy | https://leetcode.com/problems/invert-binary-tree/ |
-| 23 | Maximum Depth of Binary Tree | Trees | Easy | https://leetcode.com/problems/maximum-depth-of-binary-tree/ |
-| 24 | Binary Tree Level Order Traversal | Trees | Medium | https://leetcode.com/problems/binary-tree-level-order-traversal/ |
-| 25 | Validate Binary Search Tree | Trees | Medium | https://leetcode.com/problems/validate-binary-search-tree/ |
-| 26 | Lowest Common Ancestor of a Binary Search Tree | Trees | Medium | https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/ |
-| 27 | Binary Tree Maximum Path Sum | Trees | Hard | https://leetcode.com/problems/binary-tree-maximum-path-sum/ |
-| 28 | Kth Smallest Element in a BST | Trees | Medium | https://leetcode.com/problems/kth-smallest-element-in-a-bst/ |
-| 29 | Same Tree | Trees | Easy | https://leetcode.com/problems/same-tree/ |
-| 30 | Symmetric Tree | Trees | Easy | https://leetcode.com/problems/symmetric-tree/ |
-| 31 | Subtree of Another Tree | Trees | Easy | https://leetcode.com/problems/subtree-of-another-tree/ |
-| 32 | Diameter of Binary Tree | Trees | Easy | https://leetcode.com/problems/diameter-of-binary-tree/ |
-| 33 | Balanced Binary Tree | Trees | Easy | https://leetcode.com/problems/balanced-binary-tree/ |
-| 34 | Number of Islands | Graphs | Medium | https://leetcode.com/problems/number-of-islands/ |
-| 35 | Clone Graph | Graphs | Medium | https://leetcode.com/problems/clone-graph/ |
-| 36 | Pacific Atlantic Water Flow | Graphs | Medium | https://leetcode.com/problems/pacific-atlantic-water-flow/ |
-| 37 | Course Schedule | Graphs | Medium | https://leetcode.com/problems/course-schedule/ |
-| 38 | Number of Connected Components in an Undirected Graph | Graphs | Medium | https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/ |
-| 39 | Graph Valid Tree | Graphs | Medium | https://leetcode.com/problems/graph-valid-tree/ |
-| 40 | Reverse Linked List | Linked List | Easy | https://leetcode.com/problems/reverse-linked-list/ |
-| 41 | Merge Two Sorted Lists | Linked List | Easy | https://leetcode.com/problems/merge-two-sorted-lists/ |
-| 42 | Reorder List | Linked List | Medium | https://leetcode.com/problems/reorder-list/ |
-| 43 | Remove Linked List Elements | Linked List | Easy | https://leetcode.com/problems/remove-linked-list-elements/ |
-| 44 | Delete Node in a Linked List | Linked List | Medium | https://leetcode.com/problems/delete-node-in-a-linked-list/ |
-| 45 | Merge k Sorted Lists | Linked List | Hard | https://leetcode.com/problems/merge-k-sorted-lists/ |
-| 46 | Minimum Depth of Binary Tree | Trees | Easy | https://leetcode.com/problems/minimum-depth-of-binary-tree/ |
-| 47 | Search in a Binary Search Tree | Trees | Easy | https://leetcode.com/problems/search-in-a-binary-search-tree/ |
-| 48 | Range Sum of BST | Trees | Easy | https://leetcode.com/problems/range-sum-of-bst/ |
-| 49 | Path Sum | Trees | Easy | https://leetcode.com/problems/path-sum/ |
-| 50 | Path Sum II | Trees | Medium | https://leetcode.com/problems/path-sum-ii/ |
-| 51 | Maximum Sum of an Hourglass | Arrays | Easy | https://leetcode.com/problems/maximum-sum-of-an-hourglass/ |
-| 52 | Minimum Number of Pushes to Type Word II | Greedy | Medium | https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/ |
-| 53 | Count the Number of Fair Pairs | Two Pointers | Medium | https://leetcode.com/problems/count-the-number-of-fair-pairs/ |
-| 54 | Find the Difference of Two Arrays | Hashing | Easy | https://leetcode.com/problems/find-the-difference-of-two-arrays/ |
-| 55 | Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit | Sliding Window | Medium | https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/ |
-| 56 | Find the Minimum Area to Cover All Ones I | Arrays | Medium | https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-i/ |
-| 57 | Maximum Number of Ones in a Binary Matrix | Arrays | Medium | https://leetcode.com/problems/maximum-number-of-ones-in-a-binary-matrix/ |
-| 58 | Find Minimum Operations to Make All Elements Divisible by Three | Arrays | Easy | https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/ |
-| 59 | Find the Maximum Sum of Node Values | Trees | Hard | https://leetcode.com/problems/find-the-maximum-sum-of-node-values/ |
-| 60 | Climbing Stairs | DP | Easy | https://leetcode.com/problems/climbing-stairs/ |
-| 61 | House Robber | DP | Medium | https://leetcode.com/problems/house-robber/ |
-| 62 | House Robber II | DP | Medium | https://leetcode.com/problems/house-robber-ii/ |
-| 63 | Maximum Product Subarray | DP | Medium | https://leetcode.com/problems/maximum-product-subarray/ |
-| 64 | Word Break | DP | Medium | https://leetcode.com/problems/word-break/ |
-| 65 | Longest Increasing Subsequence | DP | Medium | https://leetcode.com/problems/longest-increasing-subsequence/ |
-| 66 | Combination Sum IV | DP | Medium | https://leetcode.com/problems/combination-sum-iv/ |
-| 67 | Coin Change | DP | Medium | https://leetcode.com/problems/coin-change/ |
-| 68 | Partition Equal Subset Sum | DP | Medium | https://leetcode.com/problems/partition-equal-subset-sum/ |
-| 69 | Number of Islands II | Graphs | Hard | https://leetcode.com/problems/number-of-islands-ii/ |
-| 70 | Course Schedule II | Graphs | Medium | https://leetcode.com/problems/course-schedule-ii/ |
-| 71 | Network Delay Time | Graphs | Medium | https://leetcode.com/problems/network-delay-time/ |
-| 72 | Merge Intervals | Arrays | Medium | https://leetcode.com/problems/merge-intervals/ |
-| 73 | Insert Interval | Arrays | Medium | https://leetcode.com/problems/insert-interval/ |
-| 74 | Non-overlapping Intervals | Greedy | Medium | https://leetcode.com/problems/non-overlapping-intervals/ |
-| 75 | Find Median from Data Stream | Heap | Hard | https://leetcode.com/problems/find-median-from-data-stream/ |
-| 76 | Meeting Rooms | Arrays | Easy | https://leetcode.com/problems/meeting-rooms/ |
-| 77 | Meeting Rooms II | Arrays | Medium | https://leetcode.com/problems/meeting-rooms-ii/ |
-| 78 | Merge Sorted Array | Arrays | Easy | https://leetcode.com/problems/merge-sorted-array/ |
-| 79 | Plus One | Arrays | Easy | https://leetcode.com/problems/plus-one/ |
-| 80 | Rotate Image | Arrays | Medium | https://leetcode.com/problems/rotate-image/ |
-| 81 | Maximum Subarray | Arrays | Medium | https://leetcode.com/problems/maximum-subarray/ |
-| 82 | Product of Array Except Self | Arrays | Medium | https://leetcode.com/problems/product-of-array-except-self/ |
-| 83 | Move Zeroes | Arrays | Easy | https://leetcode.com/problems/move-zeroes/ |
-| 84 | Find All Duplicates in an Array | Arrays | Medium | https://leetcode.com/problems/find-all-duplicates-in-an-array/ |
-| 85 | Single Number | Bit Manipulation | Easy | https://leetcode.com/problems/single-number/ |
-| 86 | Single Number II | Bit Manipulation | Medium | https://leetcode.com/problems/single-number-ii/ |
-| 87 | Number of 1 Bits | Bit Manipulation | Easy | https://leetcode.com/problems/number-of-1-bits/ |
-| 88 | Majority Element | Arrays | Easy | https://leetcode.com/problems/majority-element/ |
-| 89 | Valid Sudoku | Arrays + Hashing | Medium | https://leetcode.com/problems/valid-sudoku/ |
-| 90 | First Missing Positive | Arrays | Hard | https://leetcode.com/problems/first-missing-positive/ |
-| 91 | Majority Element II | Arrays | Medium | https://leetcode.com/problems/majority-element-ii/ |
-| 92 | Longest Palindromic Substring | Strings | Medium | https://leetcode.com/problems/longest-palindromic-substring/ |
-| 93 | Subsets | Backtracking | Medium | https://leetcode.com/problems/subsets/ |
-| 94 | Subsets II | Backtracking | Medium | https://leetcode.com/problems/subsets-ii/ |
-| 95 | Combination Sum | Backtracking | Medium | https://leetcode.com/problems/combination-sum/ |
-| 96 | Permutations | Backtracking | Medium | https://leetcode.com/problems/permutations/ |
-| 97 | Palindromic Substrings | Strings | Medium | https://leetcode.com/problems/palindromic-substrings/ |
-| 98 | Design Add and Search Words Data Structure | Trie | Medium | https://leetcode.com/problems/design-add-and-search-words-data-structure/ |
-| 99 | Implement Trie (Prefix Tree) | Trie | Medium | https://leetcode.com/problems/implement-trie-prefix-tree/ |
-| 100 | Word Search | Backtracking | Medium | https://leetcode.com/problems/word-search/ |
-| 101 | Word Search II | Backtracking | Hard | https://leetcode.com/problems/word-search-ii/ |
-| 102 | Palindrome Partitioning | Backtracking | Medium | https://leetcode.com/problems/palindrome-partitioning/ |
-| 103 | Longest Palindromic Subsequence | DP | Medium | https://leetcode.com/problems/longest-palindromic-subsequence/ |
-| 104 | Edit Distance | DP | Medium | https://leetcode.com/problems/edit-distance/ |
-| 105 | Distinct Subsequences | DP | Hard | https://leetcode.com/problems/distinct-subsequences/ |
-| 106 | Count Vowels Permutation | DP | Hard | https://leetcode.com/problems/count-vowels-permutation/ |
-| 107 | Alien Dictionary | Graphs | Hard | https://leetcode.com/problems/alien-dictionary/ |
-| 108 | Reverse Integer | Math | Medium | https://leetcode.com/problems/reverse-integer/ |
-| 109 | Palindrome Number | Math | Easy | https://leetcode.com/problems/palindrome-number/ |
-| 110 | Reverse Bits | Bit Manipulation | Easy | https://leetcode.com/problems/reverse-bits/ |
-| 111 | Missing Number | Bit Manipulation | Easy | https://leetcode.com/problems/missing-number/ |
-| 112 | Reverse String | Two Pointers | Easy | https://leetcode.com/problems/reverse-string/ |
-| 113 | Fizz Buzz | Math | Easy | https://leetcode.com/problems/fizz-buzz/ |
-| 114 | Add Binary | Bit Manipulation | Easy | https://leetcode.com/problems/add-binary/ |
-| 115 | Add Digits | Math | Easy | https://leetcode.com/problems/add-digits/ |
-| 116 | Maximum Depth of Binary Tree | Trees | Easy | https://leetcode.com/problems/maximum-depth-of-binary-tree/ |
-| 117 | Binary Tree Paths | Trees | Easy | https://leetcode.com/problems/binary-tree-paths/ |
-| 118 | Sum of Left Leaves | Trees | Easy | https://leetcode.com/problems/sum-of-left-leaves/ |
-| 119 | Count Complete Tree Nodes | Trees | Easy | https://leetcode.com/problems/count-complete-tree-nodes/ |
-| 120 | Average of Levels in Binary Tree | Trees | Easy | https://leetcode.com/problems/average-of-levels-in-binary-tree/ |
-| 121 | Path Sum III | Trees | Medium | https://leetcode.com/problems/path-sum-iii/ |
+| 3 | Group Anagrams | Arrays + Hashing | Medium | https://leetcode.com/problems/group-anagrams/ |
+| 4 | Valid Palindrome | Two Pointers | Easy | https://leetcode.com/problems/valid-palindrome/ |
+| 5 | Two Sum II - Input Array Is Sorted | Two Pointers | Medium | https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/ |
+| 6 | Best Time to Buy and Sell Stock | Sliding Window / Greedy | Easy | https://leetcode.com/problems/best-time-to-buy-and-sell-stock/ |
+| 7 | Valid Parentheses | Stack | Easy | https://leetcode.com/problems/valid-parentheses/ |
+| 8 | Longest Substring Without Repeating Characters | Sliding Window | Medium | https://leetcode.com/problems/longest-substring-without-repeating-characters/ |
+| 9 | Container With Most Water | Two Pointers | Medium | https://leetcode.com/problems/container-with-most-water/ |
+| 10 | 3Sum | Two Pointers | Medium | https://leetcode.com/problems/3sum/ |
+| 11 | Min Stack | Stack | Medium | https://leetcode.com/problems/min-stack/ |
+| 12 | Linked List Cycle | Linked List | Easy | https://leetcode.com/problems/linked-list-cycle/ |
+| 13 | Daily Temperatures | Stack (Monotonic) | Medium | https://leetcode.com/problems/daily-temperatures/ |
+| 14 | Remove Nth Node From End of List | Linked List | Medium | https://leetcode.com/problems/remove-nth-node-from-end-of-list/ |
+| 15 | Add Two Numbers | Linked List | Medium | https://leetcode.com/problems/add-two-numbers/ |
+| 16 | Binary Search | Binary Search | Easy | https://leetcode.com/problems/binary-search/ |
+| 17 | Search Insert Position | Binary Search | Easy | https://leetcode.com/problems/search-insert-position/ |
+| 18 | Find First and Last Position of Element in Sorted Array | Binary Search | Medium | https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/ |
+| 19 | Search in Rotated Sorted Array | Binary Search | Medium | https://leetcode.com/problems/search-in-rotated-sorted-array/ |
+| 20 | Find Minimum in Rotated Sorted Array | Binary Search | Medium | https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/ |
+| 21 | Invert Binary Tree | Trees | Easy | https://leetcode.com/problems/invert-binary-tree/ |
+| 22 | Maximum Depth of Binary Tree | Trees | Easy | https://leetcode.com/problems/maximum-depth-of-binary-tree/ |
+| 23 | Binary Tree Level Order Traversal | Trees | Medium | https://leetcode.com/problems/binary-tree-level-order-traversal/ |
+| 24 | Validate Binary Search Tree | Trees | Medium | https://leetcode.com/problems/validate-binary-search-tree/ |
+| 25 | Kth Smallest Element in a BST | Trees | Medium | https://leetcode.com/problems/kth-smallest-element-in-a-bst/ |
+| 26 | Find if Path Exists in Graph | Graphs | Easy | https://leetcode.com/problems/find-if-path-exists-in-graph/ |
+| 27 | Find the Town Judge | Graphs | Easy | https://leetcode.com/problems/find-the-town-judge/ |
+| 28 | Number of Islands | Graphs | Medium | https://leetcode.com/problems/number-of-islands/ |
+| 29 | Clone Graph | Graphs | Medium | https://leetcode.com/problems/clone-graph/ |
+| 30 | Course Schedule | Graphs | Medium | https://leetcode.com/problems/course-schedule/ |
+| 31 | Climbing Stairs | DP | Easy | https://leetcode.com/problems/climbing-stairs/ |
+| 32 | Min Cost Climbing Stairs | DP | Easy | https://leetcode.com/problems/min-cost-climbing-stairs/ |
+| 33 | House Robber | DP | Medium | https://leetcode.com/problems/house-robber/ |
+| 34 | Longest Increasing Subsequence | DP | Medium | https://leetcode.com/problems/longest-increasing-subsequence/ |
+| 35 | Coin Change | DP | Medium | https://leetcode.com/problems/coin-change/ |
+| 36 | Fibonacci Number | DP | Easy | https://leetcode.com/problems/fibonacci-number/ |
+| 37 | Maximum Subarray | DP | Medium | https://leetcode.com/problems/maximum-subarray/ |
+| 38 | Unique Paths | DP | Medium | https://leetcode.com/problems/unique-paths/ |
+| 39 | Word Break | DP | Medium | https://leetcode.com/problems/word-break/ |
+| 40 | Longest Common Subsequence | DP | Medium | https://leetcode.com/problems/longest-common-subsequence/ |
+| 41 | N-th Tribonacci Number | DP | Easy | https://leetcode.com/problems/n-th-tribonacci-number/ |
+| 42 | Decode Ways | DP | Medium | https://leetcode.com/problems/decode-ways/ |
+| 43 | House Robber II | DP | Medium | https://leetcode.com/problems/house-robber-ii/ |
+| 44 | Unique Paths II | DP | Medium | https://leetcode.com/problems/unique-paths-ii/ |
+| 45 | Edit Distance | DP | Medium | https://leetcode.com/problems/edit-distance/ |
+| 46 | Counting Bits | DP | Easy | https://leetcode.com/problems/counting-bits/ |
+| 47 | Minimum Path Sum | DP | Medium | https://leetcode.com/problems/minimum-path-sum/ |
+| 48 | Partition Equal Subset Sum | DP | Medium | https://leetcode.com/problems/partition-equal-subset-sum/ |
+| 49 | Jump Game | DP | Medium | https://leetcode.com/problems/jump-game/ |
+| 50 | Longest Palindromic Substring | DP | Medium | https://leetcode.com/problems/longest-palindromic-substring/ |
+| 51 | Range Sum Query - Immutable | DP | Easy | https://leetcode.com/problems/range-sum-query-immutable/ |
+| 52 | Palindromic Substrings | DP | Medium | https://leetcode.com/problems/palindromic-substrings/ |
+| 53 | Target Sum | DP | Medium | https://leetcode.com/problems/target-sum/ |
+| 54 | Coin Change II | DP | Medium | https://leetcode.com/problems/coin-change-ii/ |
+| 55 | Longest Palindromic Subsequence | DP | Medium | https://leetcode.com/problems/longest-palindromic-subsequence/ |
+| 56 | Find the Mirror Exception | Weekly Contest | Easy | https://leetcode.com/problems/find-the-mirror-exception/ |
+| 57 | Count Valid K-Distance Strings | Weekly Contest | Medium | https://leetcode.com/problems/count-valid-k-distance-strings/ |
+| 58 | Maximum Billboard Revenue | Weekly Contest | Medium | https://leetcode.com/problems/maximum-billboard-revenue/ |
+| 59 | Weighted Range Sum Queries | Weekly Contest | Hard | https://leetcode.com/problems/weighted-range-sum-queries/ |
+| 60 | Assign Cookies | Greedy | Easy | https://leetcode.com/problems/assign-cookies/ |
+| 61 | Lemonade Change | Greedy | Easy | https://leetcode.com/problems/lemonade-change/ |
+| 62 | Jump Game II | Greedy | Medium | https://leetcode.com/problems/jump-game-ii/ |
+| 63 | Gas Station | Greedy | Medium | https://leetcode.com/problems/gas-station/ |
+| 64 | Non-overlapping Intervals | Greedy | Medium | https://leetcode.com/problems/non-overlapping-intervals/ |
+| 65 | Best Time to Buy and Sell Stock II | Greedy | Medium | https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/ |
+| 66 | Partition Labels | Greedy | Medium | https://leetcode.com/problems/partition-labels/ |
+| 67 | Merge Intervals | Greedy | Medium | https://leetcode.com/problems/merge-intervals/ |
+| 68 | Task Scheduler | Greedy | Medium | https://leetcode.com/problems/task-scheduler/ |
+| 69 | Candy | Greedy | Hard | https://leetcode.com/problems/candy/ |
+| 70 | Binary Watch | Backtracking | Easy | https://leetcode.com/problems/binary-watch/ |
+| 71 | Subsets | Backtracking | Medium | https://leetcode.com/problems/subsets/ |
+| 72 | Permutations | Backtracking | Medium | https://leetcode.com/problems/permutations/ |
+| 73 | Combination Sum | Backtracking | Medium | https://leetcode.com/problems/combination-sum/ |
+| 74 | Generate Parentheses | Backtracking | Medium | https://leetcode.com/problems/generate-parentheses/ |
+| 75 | Sum of All Subset XOR Totals | Backtracking | Easy | https://leetcode.com/problems/sum-of-all-subset-xor-totals/ |
+| 76 | Combinations | Backtracking | Medium | https://leetcode.com/problems/combinations/ |
+| 77 | Letter Combinations of a Phone Number | Backtracking | Medium | https://leetcode.com/problems/letter-combinations-of-a-phone-number/ |
+| 78 | Combination Sum II | Backtracking | Medium | https://leetcode.com/problems/combination-sum-ii/ |
+| 79 | Subsets II | Backtracking | Medium | https://leetcode.com/problems/subsets-ii/ |
+| 80 | Permutations II | Backtracking | Medium | https://leetcode.com/problems/permutations-ii/ |
+| 81 | Combination Sum III | Backtracking | Medium | https://leetcode.com/problems/combination-sum-iii/ |
+| 82 | Palindrome Partitioning | Backtracking | Medium | https://leetcode.com/problems/palindrome-partitioning/ |
+| 83 | Word Search | Backtracking | Medium | https://leetcode.com/problems/word-search/ |
+| 84 | N-Queens | Backtracking | Hard | https://leetcode.com/problems/n-queens/ |
+| 85 | Valid Anagram | Hashing | Easy | https://leetcode.com/problems/valid-anagram/ |
+| 86 | Move Zeroes | Two Pointers | Easy | https://leetcode.com/problems/move-zeroes/ |
+| 87 | Reverse Linked List | Linked List | Easy | https://leetcode.com/problems/reverse-linked-list/ |
+| 88 | Symmetric Tree | Trees | Easy | https://leetcode.com/problems/symmetric-tree/ |
+| 89 | Single Number | Bit Manipulation | Easy | https://leetcode.com/problems/single-number/ |
+| 90 | Roman to Integer | Strings | Easy | https://leetcode.com/problems/roman-to-integer/ |
+| 91 | Longest Common Prefix | Strings | Easy | https://leetcode.com/problems/longest-common-prefix/ |
+| 92 | Merge Two Sorted Lists | Linked List | Easy | https://leetcode.com/problems/merge-two-sorted-lists/ |
+| 93 | Remove Duplicates from Sorted Array | Two Pointers | Easy | https://leetcode.com/problems/remove-duplicates-from-sorted-array/ |
+| 94 | Plus One | Arrays | Easy | https://leetcode.com/problems/plus-one/ |
+| 95 | Sqrt(x) | Binary Search | Easy | https://leetcode.com/problems/sqrtx/ |
+| 96 | Pascal's Triangle | DP | Easy | https://leetcode.com/problems/pascals-triangle/ |
+| 97 | Majority Element | Hashing | Easy | https://leetcode.com/problems/majority-element/ |
+| 98 | Palindrome Number | Strings | Easy | https://leetcode.com/problems/palindrome-number/ |
+| 99 | Find the Index of the First Occurrence in a String | Strings | Easy | https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/ |
+| 100 | Length of Last Word | Strings | Easy | https://leetcode.com/problems/length-of-last-word/ |
+| 101 | Reverse String | Strings | Easy | https://leetcode.com/problems/reverse-string/ |
+| 102 | Happy Number | Hashing | Easy | https://leetcode.com/problems/happy-number/ |
+| 103 | Contains Duplicate II | Hashing | Easy | https://leetcode.com/problems/contains-duplicate-ii/ |
+| 104 | Middle of the Linked List | Linked List | Easy | https://leetcode.com/problems/middle-of-the-linked-list/ |
+| 105 | Diameter of Binary Tree | Trees | Easy | https://leetcode.com/problems/diameter-of-binary-tree/ |
+| 106 | Valid Palindrome II | Strings | Easy | https://leetcode.com/problems/valid-palindrome-ii/ |
+| 107 | First Unique Character in a String | Hashing | Easy | https://leetcode.com/problems/first-unique-character-in-a-string/ |
+| 108 | Missing Number | Arrays | Easy | https://leetcode.com/problems/missing-number/ |
+| 109 | Fizz Buzz | Arrays | Easy | https://leetcode.com/problems/fizz-buzz/ |
+| 110 | Isomorphic Strings | Hashing | Easy | https://leetcode.com/problems/isomorphic-strings/ |
+| 111 | Squares of a Sorted Array | Two Pointers | Easy | https://leetcode.com/problems/squares-of-a-sorted-array/ |
+| 112 | Binary Tree Inorder Traversal | Trees | Easy | https://leetcode.com/problems/binary-tree-inorder-traversal/ |
+| 113 | Letter Case Permutation | Backtracking | Medium | https://leetcode.com/problems/letter-case-permutation/ |
+| 114 | Restore IP Addresses | Backtracking | Medium | https://leetcode.com/problems/restore-ip-addresses/ |
+| 115 | N-Queens II | Backtracking | Hard | https://leetcode.com/problems/n-queens-ii/ |
+| 116 | Word Search II | Backtracking | Hard | https://leetcode.com/problems/word-search-ii/ |
+| 117 | Sudoku Solver | Backtracking | Hard | https://leetcode.com/problems/sudoku-solver/ |
+| 118 | Ransom Note | Hashing | Easy | https://leetcode.com/problems/ransom-note/ |
+| 119 | Remove Duplicates from Sorted List | Linked List | Easy | https://leetcode.com/problems/remove-duplicates-from-sorted-list/ |
+| 120 | Merge Sorted Array | Arrays | Easy | https://leetcode.com/problems/merge-sorted-array/ |
+| 121 | Number of 1 Bits | Bit Manipulation | Easy | https://leetcode.com/problems/number-of-1-bits/ |
 | 122 | Same Tree | Trees | Easy | https://leetcode.com/problems/same-tree/ |
 | 123 | Remove Element | Arrays | Easy | https://leetcode.com/problems/remove-element/ |
 | 124 | Convert Sorted Array to Binary Search Tree | Trees | Easy | https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/ |
@@ -150,38 +150,39 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 140 | Distribute Candies | Hashing | Easy | https://leetcode.com/problems/distribute-candies/ |
 | 141 | Binary Number with Alternating Bits | Bit Manipulation | Easy | https://leetcode.com/problems/binary-number-with-alternating-bits/ |
 | 142 | Backspace String Compare | Stack | Easy | https://leetcode.com/problems/backspace-string-compare/ |
+| 143 | Can Place Flowers | Greedy | Easy | https://leetcode.com/problems/can-place-flowers/ |
+| 144 | Reverse Vowels of a String | Two Pointers | Easy | https://leetcode.com/problems/reverse-vowels-of-a-string/ |
+| 145 | Search in a Binary Search Tree | Trees | Easy | https://leetcode.com/problems/search-in-a-binary-search-tree/ |
+| 146 | Remove Linked List Elements | Linked List | Easy | https://leetcode.com/problems/remove-linked-list-elements/ |
+| 147 | Baseball Game | Stack | Easy | https://leetcode.com/problems/baseball-game/ |
 
-## About
-Daily LeetCode streak and progress. Latest verified totals: 127 solved (Easy 61 / Medium 60 / Hard 6) on the public profile (last verified 2026-12-11). Each problem above is linked to its LeetCode page; solution code lives in the matching topic folder.
-
-## Daily Progress
-- Day 1 (2026-11-19): Two Sum, Contains Duplicate, Valid Anagram, Group Anagrams, Valid Palindrome, Two Sum II, Best Time to Buy and Sell Stock, Valid Parentheses, Longest Substring Without Repeating Characters, Container With Most Water, 3Sum, Min Stack, Linked List Cycle, Daily Temperatures, Remove Nth Node From End of List, Add Two Numbers, Binary Search, Search Insert Position, Find First and Last Position of Element in Sorted Array, Search in Rotated Sorted Array
-- Day 2 (2026-11-20): Find Minimum in Rotated Sorted Array, Invert Binary Tree, Maximum Depth of Binary Tree, Binary Tree Level Order Traversal, Validate Binary Search Tree, Lowest Common Ancestor of a Binary Search Tree, Binary Tree Maximum Path Sum, Kth Smallest Element in a BST, Same Tree, Symmetric Tree, Subtree of Another Tree, Diameter of Binary Tree, Balanced Binary Tree, Number of Islands, Clone Graph, Pacific Atlantic Water Flow, Course Schedule, Number of Connected Components in an Undirected Graph, Graph Valid Tree, Reverse Linked List
-- Day 3 (2026-11-21): Merge Two Sorted Lists, Reorder List, Remove Linked List Elements, Delete Node in a Linked List, Merge k Sorted Lists, Minimum Depth of Binary Tree, Search in a Binary Search Tree, Range Sum of BST, Path Sum, Path Sum II
-- Day 4 (2026-11-22): Count Vowels Permutation, Alien Dictionary, Reverse Integer, Palindrome Number, Reverse Bits, Missing Number, Reverse String, Fizz Buzz, Add Binary, Add Digits
-- Day 5 (2026-11-23): Maximum Depth of Binary Tree, Binary Tree Paths, Sum of Left Leaves, Count Complete Tree Nodes, Average of Levels in Binary Tree
-- Day 6 (2026-11-24): Path Sum III, Same Tree, Valid Sudoku, First Missing Positive, Majority Element II, Longest Palindromic Substring
-- Day 7 (2026-11-25): Subsets, Subsets II, Combination Sum, Permutations, Palindromic Substrings, Design Add and Search Words Data Structure, Implement Trie (Prefix Tree), Word Search, Word Search II, Palindrome Partitioning
-- Day 8 (2026-11-26): Longest Palindromic Subsequence, Edit Distance, Distinct Subsequences, Count Vowels Permutation, Alien Dictionary, Reverse Integer, Palindrome Number, Reverse Bits, Missing Number, Reverse String
-- Day 9 (2026-11-27): Fizz Buzz, Add Binary, Add Digits, Maximum Depth of Binary Tree, Binary Tree Paths, Sum of Left Leaves, Count Complete Tree Nodes, Average of Levels in Binary Tree, Path Sum III, Same Tree
-- Day 10 (2026-11-28): Valid Sudoku, First Missing Positive, Majority Element II, Longest Palindromic Substring, Subsets, Subsets II, Combination Sum, Permutations, Palindromic Substrings, Design Add and Search Words Data Structure
-- Day 11 (2026-11-29): Maximum Sum of an Hourglass, Minimum Number of Pushes to Type Word II, Count the Number of Fair Pairs, Find the Difference of Two Arrays, Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
-- Day 12 (2026-11-30): Find the Minimum Area to Cover All Ones I, Maximum Number of Ones in a Binary Matrix, Find Minimum Operations to Make All Elements Divisible by Three, Find the Maximum Sum of Node Values, Climbing Stairs
-- Day 13 (2026-12-01): House Robber, House Robber II, Maximum Product Subarray, Word Break, Longest Increasing Subsequence
-- Day 14 (2026-12-02): Combination Sum IV, Coin Change, Partition Equal Subset Sum, Number of Islands II, Course Schedule II
-- Day 15 (2026-12-03): Network Delay Time, Merge Intervals, Insert Interval, Non-overlapping Intervals, Find Median from Data Stream
-- Day 16 (2026-12-04): Meeting Rooms, Meeting Rooms II, Merge Sorted Array, Plus One, Rotate Image
-- Day 17 (2026-12-05): Maximum Subarray, Product of Array Except Self, Move Zeroes, Find All Duplicates in an Array, Single Number
-- Day 18 (2026-12-06): Single Number II, Number of 1 Bits, Majority Element, Valid Sudoku, First Missing Positive
-- Day 19 (2026-12-07): Majority Element II, Longest Palindromic Substring, Subsets, Subsets II, Combination Sum
-- Day 20 (2026-12-08): Permutations, Palindromic Substrings, Design Add and Search Words Data Structure, Implement Trie (Prefix Tree), Word Search
-- Day 21 (2026-12-09): Word Search II, Palindrome Partitioning, Longest Palindromic Subsequence, Edit Distance, Distinct Subsequences
-- Day 22 (2026-12-10): Count Vowels Permutation, Alien Dictionary, Reverse Integer, Palindrome Number, Reverse Bits, Missing Number, Reverse String, Fizz Buzz, Add Binary, Add Digits
+Status: **All 147 Accepted on LeetCode** in live sessions and verified on the public profile (147 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
+Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
+Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
+Day 4 submissions (2026-11-22): Binary Search 2201423962, Search Insert Position 2201425315, Find First and Last Position 2201429830, Search in Rotated Sorted Array 2201434076, Find Minimum in Rotated Sorted Array 2201435257.
+Day 5 submissions (2026-11-23): Invert Binary Tree 2201938148, Maximum Depth of Binary Tree 2201938951, Binary Tree Level Order Traversal 2201941029, Validate Binary Search Tree 2201943230, Kth Smallest Element in a BST 2201944194.
+Day 6 submissions (2026-11-25): Find if Path Exists in Graph 2203239895, Find the Town Judge 2203241624, Number of Islands 2203245116, Clone Graph 2203247327, Course Schedule 2203250088.
+Day 7 submissions (2026-11-25): Climbing Stairs 2203422690, Min Cost Climbing Stairs 2203424429, House Robber 2203426012, Longest Increasing Subsequence 2203428782, Coin Change 2203432758.
+Day 8 submissions (2026-11-26): Fibonacci Number 2203988766, Maximum Subarray 2203990196, Unique Paths 2203991637, Word Break 2203993552, Longest Common Subsequence 2203995758.
+Day 9 submissions (2026-11-27): N-th Tribonacci Number 2204594265, Decode Ways 2204595789, House Robber II 2204597125, Unique Paths II 2204598685, Edit Distance 2204601789.
+Day 10 submissions (2026-11-28): Counting Bits 2205176131, Minimum Path Sum 2205289846, Partition Equal Subset Sum 2205292042, Jump Game 2205293724, Longest Palindromic Substring 2205296490.
+Day 11 submissions (2026-11-29): Range Sum Query - Immutable 2205887001, Palindromic Substrings 2205890189, Target Sum 2205893457, Coin Change II 2205895886, Longest Palindromic Subsequence 2205899481.
+Weekly Contest solves by Bhaumik himself (2026-11-29 evening, live contest): Find the Mirror Exception 2205872111, Count Valid K-Distance Strings 2205873142, Maximum Billboard Revenue 2205876159, Weighted Range Sum Queries 2205880284 — his first contest, 4/4 including a Hard. Contest rating not yet shown on the profile (userContestRanking still null).
+Day 12 submissions (2026-11-30): Assign Cookies 2206532855, Lemonade Change 2206537654, Jump Game II 2206540477, Gas Station 2206543839, Non-overlapping Intervals 2206547010.
+Day 13 submissions (2026-12-01): Best Time to Buy and Sell Stock II 2207211575, Partition Labels 2207214050, Merge Intervals 2207216309, Task Scheduler 2207218421, Candy 2207246986 (Candy TLE'd twice first — 2207220860, 2207221252 — because the second loop had been entered nested inside the first during line-by-line entry; re-entered cleanly and Accepted 1006/1006 on retry).
+Day 14 submissions (2026-12-02): Binary Watch 2207989001, Subsets 2207992586, Permutations 2207997759, Combination Sum 2208003363, Generate Parentheses 2208010188.
+Day 15 submissions (2026-12-03): Sum of All Subset XOR Totals 2208832413, Combinations 2208835208, Letter Combinations of a Phone Number 2208841484, Combination Sum II 2208845495, Subsets II 2208849131.
+Day 16 submissions (2026-12-04): Permutations II 2209359194, Combination Sum III 2209361709, Palindrome Partitioning 2209364145, Word Search 2209369400, N-Queens 2209387819.
+Day 17 submissions (2026-12-05, all Easy at the user's request — no Medium/Hard today): Valid Anagram 2209772310, Move Zeroes 2209774741, Reverse Linked List 2209778637, Symmetric Tree 2209783720, Single Number 2209785085.
+Day 18 submissions (2026-12-06, 8 Easy at the user's request — no Medium/Hard today): Roman to Integer 2210950828, Longest Common Prefix 2210952686, Merge Two Sorted Lists 2210956925, Remove Duplicates from Sorted Array 2210958533, Plus One 2210960118, Sqrt(x) 2210961865, Pascal's Triangle 2210963585, Majority Element 2210965282.
+Day 19 submissions (2026-12-07, 8 Easy at the user's request — no Medium/Hard today): Palindrome Number 2211601468, Find the Index of the First Occurrence in a String 2211603012, Length of Last Word 2211604668, Reverse String 2211606048, Happy Number 2211607396, Contains Duplicate II 2211608763, Middle of the Linked List 2211610165, Diameter of Binary Tree 2211612561.
+Day 20 submissions (2026-12-08, 7 Easy at the user's request — no Medium/Hard today): Valid Palindrome II 2212535453, First Unique Character in a String 2212537712, Missing Number 2212539432, Fizz Buzz 2212542825, Isomorphic Strings 2212545508, Squares of a Sorted Array 2212549461, Binary Tree Inorder Traversal 2212552339.
+Day 21 submissions (2026-12-10, Backtracking finale — 2 Medium / 3 Hard): Letter Case Permutation 2213749641, Restore IP Addresses 2213752604, N-Queens II 2213755721, Word Search II 2213759882, Sudoku Solver 2213764628.
+Day 22 submissions (2026-12-10, 5 Easy — new Easy-only rule): Ransom Note 2214126789, Remove Duplicates from Sorted List 2214129170, Merge Sorted Array 2214132022, Number of 1 Bits 2214133288, Same Tree 2214135873.
 Day 23 submissions (2026-12-11, 5 Easy): Remove Element 2214640020, Convert Sorted Array to Binary Search Tree 2214642434, Intersection of Two Arrays 2214644332, Power of Two 2214645623, Palindrome Linked List 2214648706.
 Day 24 submissions (2026-12-12, 5 Easy): Intersection of Two Linked Lists 2215083373, Balanced Binary Tree 2215084215, Find the Difference 2215084606, Power of Four 2215084879, Find All Numbers Disappeared in an Array 2215085493.
 Day 25 submissions (2026-12-13, 5 Easy): Third Maximum Number 2216149242, Next Greater Element I 2216150395, Flood Fill 2216152497, Jewels and Stones 2216153181, Merge Two Binary Trees 2216154818.
 Day 26 submissions (2026-12-14, 5 Easy): Max Consecutive Ones 2216899520, Minimum Absolute Difference in BST 2216902031, Distribute Candies 2216902707, Binary Number with Alternating Bits 2216903610, Backspace String Compare 2216905479.
-Note: Daily Progress lists what was solved each day; it may repeat problems solved on earlier days (e.g. Day 21 repeats some Day 8 problems, Day 22 repeats some Day 4 problems). The table above is the authoritative unique-problem list.
-
-## Verified Submissions (2026-12-11)
-Status: **All 142 Accepted on LeetCode** in live sessions and verified on the public profile (142 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Day 27 submissions (2026-12-15, 5 Easy): Can Place Flowers 2217309142, Reverse Vowels of a String 2217312182, Search in a Binary Search Tree 2217314507, Remove Linked List Elements 2217317539, Baseball Game 2217320648.
+Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
