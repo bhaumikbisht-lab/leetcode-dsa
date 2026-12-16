@@ -4,7 +4,7 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 
 ## Progress
 
-**Total solved: 147** (Easy 81 / Medium 60 / Hard 6) — last verified 2026-12-15
+**Total solved: 152** (Easy 86 / Medium 60 / Hard 6) — last verified 2026-12-16
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -155,8 +155,13 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 145 | Search in a Binary Search Tree | Trees | Easy | https://leetcode.com/problems/search-in-a-binary-search-tree/ |
 | 146 | Remove Linked List Elements | Linked List | Easy | https://leetcode.com/problems/remove-linked-list-elements/ |
 | 147 | Baseball Game | Stack | Easy | https://leetcode.com/problems/baseball-game/ |
+| 148 | Find Pivot Index | Arrays | Easy | https://leetcode.com/problems/find-pivot-index/ |
+| 149 | Intersection of Two Arrays II | Hashing | Easy | https://leetcode.com/problems/intersection-of-two-arrays-ii/ |
+| 150 | Leaf-Similar Trees | Trees | Easy | https://leetcode.com/problems/leaf-similar-trees/ |
+| 151 | Reverse Only Letters | Two Pointers | Easy | https://leetcode.com/problems/reverse-only-letters/ |
+| 152 | Hamming Distance | Bit Manipulation | Easy | https://leetcode.com/problems/hamming-distance/ |
 
-Status: **All 147 Accepted on LeetCode** in live sessions and verified on the public profile (147 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 152 Accepted on LeetCode** in live sessions and verified on the public profile (152 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
 Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
@@ -185,4 +190,5 @@ Day 24 submissions (2026-12-12, 5 Easy): Intersection of Two Linked Lists 221508
 Day 25 submissions (2026-12-13, 5 Easy): Third Maximum Number 2216149242, Next Greater Element I 2216150395, Flood Fill 2216152497, Jewels and Stones 2216153181, Merge Two Binary Trees 2216154818.
 Day 26 submissions (2026-12-14, 5 Easy): Max Consecutive Ones 2216899520, Minimum Absolute Difference in BST 2216902031, Distribute Candies 2216902707, Binary Number with Alternating Bits 2216903610, Backspace String Compare 2216905479.
 Day 27 submissions (2026-12-15, 5 Easy): Can Place Flowers 2217309142, Reverse Vowels of a String 2217312182, Search in a Binary Search Tree 2217314507, Remove Linked List Elements 2217317539, Baseball Game 2217320648.
+Day 28 submissions (2026-12-16, 5 Easy): Find Pivot Index 2218252599, Intersection of Two Arrays II 2218254338, Leaf-Similar Trees 2218256513, Reverse Only Letters 2218258871, Hamming Distance 2218259849.
 Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
