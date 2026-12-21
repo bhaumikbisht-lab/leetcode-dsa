@@ -4,7 +4,7 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 
 ## Progress
 
-**Total solved: 172** (Easy 106 / Medium 60 / Hard 6) — last verified 2026-12-20
+**Total solved: 177** (Easy 111 / Medium 60 / Hard 6) — last verified 2026-12-21
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -180,8 +180,13 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 170 | Longest Continuous Increasing Subsequence | Arrays | Easy | https://leetcode.com/problems/longest-continuous-increasing-subsequence/ |
 | 171 | Valid Mountain Array | Arrays | Easy | https://leetcode.com/problems/valid-mountain-array/ |
 | 172 | Sort Array By Parity | Arrays | Easy | https://leetcode.com/problems/sort-array-by-parity/ |
+| 173 | Height Checker | Arrays | Easy | https://leetcode.com/problems/height-checker/ |
+| 174 | Uncommon Words from Two Sentences | Hashing | Easy | https://leetcode.com/problems/uncommon-words-from-two-sentences/ |
+| 175 | Sort Array By Parity II | Two Pointers | Easy | https://leetcode.com/problems/sort-array-by-parity-ii/ |
+| 176 | Find Common Characters | Hashing | Easy | https://leetcode.com/problems/find-common-characters/ |
+| 177 | Available Captures for Rook | Arrays | Easy | https://leetcode.com/problems/available-captures-for-rook/ |
 
-Status: **All 172 Accepted on LeetCode** in live sessions and verified on the public profile (172 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 177 Accepted on LeetCode** in live sessions and verified on the public profile (177 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
 Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
@@ -215,4 +220,5 @@ Day 29 submissions (2026-12-17, 5 Easy): Maximum Average Subarray I 2218819215, 
 Day 30 submissions (2026-12-18, 5 new Easy + 1 repeat re-submit): Shortest Distance to a Character 2219878166, Transpose Matrix 2219880145, DI String Match 2219882152, Squares of a Sorted Array 2219886369 (repeat of Day 20), Remove All Adjacent Duplicates In String 2219889447, Unique Number of Occurrences 2219891845.
 Day 31 submissions (2026-12-19, 5 Easy): Reshape the Matrix 2220504289, Flipping an Image 2220506063, Toeplitz Matrix 2220507725, Longest Palindrome 2220509280, Subtree of Another Tree 2220511930.
 Day 32 submissions (2026-12-20, 5 Easy): Longest Harmonious Subsequence 2221219246, Degree of an Array 2221221410, Longest Continuous Increasing Subsequence 2221223474, Valid Mountain Array 2221225335, Sort Array By Parity 2221226424.
+Day 33 submissions (2026-12-21, 5 Easy): Height Checker 2221992881, Uncommon Words from Two Sentences 2221994983, Sort Array By Parity II 2221998232, Find Common Characters 2222000286, Available Captures for Rook 2222004328.
 Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
