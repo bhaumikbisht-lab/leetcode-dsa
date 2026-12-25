@@ -4,7 +4,7 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 
 ## Progress
 
-**Total solved: 192** (Easy 126 / Medium 60 / Hard 6) — last verified 2026-12-24
+**Total solved: 197** (Easy 131 / Medium 60 / Hard 6) — last verified 2026-12-25
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -200,8 +200,13 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 190 | Unique Morse Code Words | Hashing | Easy | https://leetcode.com/problems/unique-morse-code-words/ |
 | 191 | Fair Candy Swap | Hashing | Easy | https://leetcode.com/problems/fair-candy-swap/ |
 | 192 | Projection Area of 3D Shapes | Arrays | Easy | https://leetcode.com/problems/projection-area-of-3d-shapes/ |
+| 193 | Minimum Absolute Difference | Arrays | Easy | https://leetcode.com/problems/minimum-absolute-difference/ |
+| 194 | Lucky Numbers in a Matrix | Arrays | Easy | https://leetcode.com/problems/lucky-numbers-in-a-matrix/ |
+| 195 | Sort Integers by The Number of 1 Bits | Arrays | Easy | https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits/ |
+| 196 | Buddy Strings | Strings | Easy | https://leetcode.com/problems/buddy-strings/ |
+| 197 | Surface Area of 3D Shapes | Arrays | Easy | https://leetcode.com/problems/surface-area-of-3d-shapes/ |
 
-Status: **All 192 Accepted on LeetCode** in live sessions and verified on the public profile (192 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 197 Accepted on LeetCode** in live sessions and verified on the public profile (197 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
 Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
@@ -239,4 +244,5 @@ Day 33 submissions (2026-12-21, 5 Easy): Height Checker 2221992881, Uncommon Wor
 Day 34 submissions (2026-12-22, 5 Easy): Self Dividing Numbers 2222672841, Positions of Large Groups 2222674315, Goat Latin 2222675824, Most Common Word 2222678184, Shortest Completing Word 2222680633.
 Day 35 submissions (2026-12-23, 5 Easy): Detect Capital 2223376450, Keyboard Row 2223377707, Relative Ranks 2223379206, License Key Formatting 2223380294, Find Mode in Binary Search Tree 2223382854.
 Day 36 submissions (2026-12-24, 5 Easy): Smallest Range I 2224062166, Number of Lines To Write String 2224063497, Unique Morse Code Words 2224064462, Fair Candy Swap 2224065881, Projection Area of 3D Shapes 2224066812.
+Day 37 submissions (2026-12-25, 5 Easy): Minimum Absolute Difference 2224720180, Lucky Numbers in a Matrix 2224721024, Sort Integers by The Number of 1 Bits 2224721688, Buddy Strings 2224723001, Surface Area of 3D Shapes 2224724919.
 Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
