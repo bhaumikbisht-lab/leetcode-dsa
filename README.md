@@ -4,7 +4,7 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 
 ## Progress
 
-**Total solved: 200** (Easy 134 / Medium 60 / Hard 6) — last verified 2026-12-27
+**Total solved: 202** (Easy 136 / Medium 60 / Hard 6) — last verified 2026-12-27
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -208,8 +208,10 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 198 | Running Sum of 1d Array | Arrays | Easy | https://leetcode.com/problems/running-sum-of-1d-array/ |
 | 199 | Kids With the Greatest Number of Candies | Arrays | Easy | https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/ |
 | 200 | Last Stone Weight | Heap | Easy | https://leetcode.com/problems/last-stone-weight/ |
+| 201 | Shuffle the Array | Arrays | Easy | https://leetcode.com/problems/shuffle-the-array/ |
+| 202 | Number of Good Pairs | Hashing | Easy | https://leetcode.com/problems/number-of-good-pairs/ |
 
-Status: **All 200 Accepted on LeetCode** in live sessions and verified on the public profile (200 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 202 Accepted on LeetCode** in live sessions and verified on the public profile (202 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
 Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
@@ -249,4 +251,5 @@ Day 35 submissions (2026-12-23, 5 Easy): Detect Capital 2223376450, Keyboard Row
 Day 36 submissions (2026-12-24, 5 Easy): Smallest Range I 2224062166, Number of Lines To Write String 2224063497, Unique Morse Code Words 2224064462, Fair Candy Swap 2224065881, Projection Area of 3D Shapes 2224066812.
 Day 37 submissions (2026-12-25, 5 Easy): Minimum Absolute Difference 2224720180, Lucky Numbers in a Matrix 2224721024, Sort Integers by The Number of 1 Bits 2224721688, Buddy Strings 2224723001, Surface Area of 3D Shapes 2224724919.
 Day 38 submissions (2026-12-27, 3 Easy): Running Sum of 1d Array 2225786321, Kids With the Greatest Number of Candies 2225786957, Last Stone Weight 2225788850.
+Day 39 submissions (2026-12-27, 2 Easy): Shuffle the Array 2226119408, Number of Good Pairs 2226120598.
 Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
