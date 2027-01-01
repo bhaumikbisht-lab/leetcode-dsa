@@ -4,7 +4,7 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 
 ## Progress
 
-**Total solved: 210** (Easy 144 / Medium 60 / Hard 6) — last verified 2026-12-30
+**Total solved: 212** (Easy 146 / Medium 60 / Hard 6) — last verified 2027-01-01
 
 | # | Problem | Topic | Difficulty | LeetCode |
 |---|---------|-------|------------|----------|
@@ -218,8 +218,10 @@ Daily DSA practice in Python. LeetCode: [bhaumikb07](https://leetcode.com/u/bhau
 | 208 | How Many Numbers Are Smaller Than the Current Number | Arrays | Easy | https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/ |
 | 209 | Create Target Array in the Given Order | Arrays | Easy | https://leetcode.com/problems/create-target-array-in-the-given-order/ |
 | 210 | Find Numbers with Even Number of Digits | Arrays | Easy | https://leetcode.com/problems/find-numbers-with-even-number-of-digits/ |
+| 211 | Decompress Run-Length Encoded List | Arrays | Easy | https://leetcode.com/problems/decompress-run-length-encoded-list/ |
+| 212 | Shuffle String | Strings | Easy | https://leetcode.com/problems/shuffle-string/ |
 
-Status: **All 210 Accepted on LeetCode** in live sessions and verified on the public profile (210 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
+Status: **All 212 Accepted on LeetCode** in live sessions and verified on the public profile (212 problems solved, Python3). Rows 51–55 are the Day 11 daily pack; rows 56–59 are Bhaumik's own Weekly Contest solves (29 Nov 2026, solved by himself during the live contest — no code files for these, only the README record).
 Day 1 submissions (2026-11-20): Two Sum 2199678509, Contains Duplicate 2199678876, Group Anagrams 2199679379, Valid Palindrome 2199679936, Two Sum II 2199680519.
 Day 2 submissions (2026-11-20): Best Time to Buy and Sell Stock 2200148700, Valid Parentheses 2200150114, Longest Substring Without Repeating Characters 2200151482, Container With Most Water 2200153157, 3Sum 2200154823.
 Day 3 submissions (2026-11-21): Min Stack 2200725044, Linked List Cycle 2200726934, Daily Temperatures 2200729077, Remove Nth Node From End of List 2200731035, Add Two Numbers 2200734264.
@@ -263,4 +265,5 @@ Day 39 submissions (2026-12-27, 2 Easy): Shuffle the Array 2226119408, Number of
 Day 40 submissions (2026-12-28, 3 Easy): Richest Customer Wealth 2226636324, Concatenation of Array 2226637233, Final Value of Variable After Performing Operations 2226638148.
 Day 41 submissions (2026-12-29, 2 Easy): Defanging an IP Address 2227622009, Number of Steps to Reduce a Number to Zero 2227624169.
 Day 42 submissions (2026-12-30, 3 Easy): How Many Numbers Are Smaller Than the Current Number 2228196325, Create Target Array in the Given Order 2228197616, Find Numbers with Even Number of Digits 2228198574.
+Day 43 submissions (2027-01-01, 2 Easy): Decompress Run-Length Encoded List 2229221887, Shuffle String 2229222771.
 Note: Min Stack is Medium on LeetCode — the Easy/Medium split above reflects LeetCode's own difficulty labels (corrected 2026-11-22). Maximum Subarray is also Medium on LeetCode, not Easy (corrected 2026-11-26 after GraphQL verification).
